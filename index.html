@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdulloh Xafizov</title>
+<meta name="description" content="Sotuv bölimi rahbari (ROP). Yölim, loyihalarim va nimani örgataman.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://abdullohsales.github.io/">
+<meta property="og:title" content="Abdulloh Xafizov"><meta property="og:description" content="Sotuv bölimi rahbari (ROP). Yölim, loyihalarim va nimani örgataman.">
+<meta property="og:image" content="https://abdullohsales.github.io/portret.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="abdullohsales.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--deep:#edf2ef;--mid:#fff;--ink:#10291f;--soft:#4a6157;--coral:#0e6b4a;--lamp:#dcae49}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Onest,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,4.6vw,46px);margin-bottom:28px}h3{font-size:20px;line-height:1.25}p{margin:0;max-width:62ch}
+.band{padding:clamp(56px,8vw,104px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+button,.btn{font:700 16px Onest,sans-serif;min-height:48px;padding:12px 22px;border:0;border-radius:12px;background:var(--coral);color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.ghost{background:#0a35271c;color:var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+small{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#0a4231;padding:10px max(5vw,18px)}
+nav .in{display:flex;align-items:center;gap:22px}nav b{font-family:Unbounded;font-size:16px;margin-right:auto}
+nav{color:#fff}nav a{color:#fff;text-decoration:none;padding:10px 0}nav .btn,#top .btn:not(.ghost){background:var(--lamp);color:#10291f}nav .btn{;padding:10px 18px;min-height:44px}
+@media(max-width:720px){nav a:not(.btn){display:none}}
+#top{position:relative;background:linear-gradient(#0a4231,#0e6b4a 60%,#2a8a66);overflow:hidden;padding:clamp(28px,5vw,64px) max(5vw,18px) 0}
+#top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+#top h1{font-size:clamp(36px,6vw,64px);margin:6px 0 16px}
+#top{color:#fff}#top .ghost{background:#ffffff26;color:#fff}#top .t{padding-bottom:clamp(40px,8vw,110px);align-self:center}
+.role{font-weight:700;font-size:20px;color:#f0cd7c;margin-bottom:12px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media(max-width:760px){#top .in{grid-template-columns:minmax(0,1fr);gap:0}#top{color:#fff}#top .ghost{background:#ffffff26;color:#fff}#top .t{padding-bottom:20px}}
+.lit{background:var(--deep);padding:16px max(5vw,18px)}.lit .in{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+#top ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}#top li{padding-left:20px;position:relative}#top li::before{content:"";position:absolute;left:0;top:8px;width:10px;height:10px;background:#dcae49;border-radius:3px}
+</style>
+<nav><div class="in"><a id="uy" href="#top" aria-label="Abdullohsales, boş sahifaga qaytiş"><svg viewBox="0 0 64 56" aria-hidden="true"><path fill="#123c2e" d="M8 56L32 7l24 49z"/><path class="nur" d="M32 15l9 18H23z"/><path class="ust" style="--i:0" d="M18 48h7v8h-7z"/><path class="ust" style="--i:1" d="M28.500 44h7v12h-7z"/><path class="ust" style="--i:2" d="M39 40h7v16h-7z"/><path class="harf" d="M5 56L32 4l27 52M20 36h24"/></svg><strong>Abdulloh<em>sales</em></strong><span>Boş sahifa</span></a><svg width="0" height="0" style="position:absolute" aria-hidden="true"><linearGradient id="fas" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2f7259"/><stop offset="1" stop-color="#164233"/></linearGradient></svg><div id="koca"><a href="#men"><svg viewBox="0 0 114 64" aria-hidden="true"><path d="M36 44l7-5V64h-7z" fill="#0c2a20"/><path d="M16 44l7-5h20l-7 5z" fill="#3f8166"/><path d="M16 44h20V64h-20z" fill="url(#fas)"/><path d="M16 44h20" stroke="#d9b870" stroke-width="1.200"/><rect class="w" x="20.0" y="50" width="4" height="5" style="--d:55ms"/><rect class="y" x="28.0" y="50" width="4" height="5" style="--d:55ms"/><path d="M63 30l7-5V64h-7z" fill="#0c2a20"/><path d="M43 30l7-5h20l-7 5z" fill="#3f8166"/><path d="M43 30h20V64h-20z" fill="url(#fas)"/><path d="M43 30h20" stroke="#d9b870" stroke-width="1.200"/><rect class="w" x="47.0" y="36" width="4" height="5" style="--d:110ms"/><rect class="y" x="55.0" y="36" width="4" height="5" style="--d:110ms"/><rect class="w" x="47.0" y="45" width="4" height="5" style="--d:55ms"/><rect class="w" x="55.0" y="45" width="4" height="5" style="--d:55ms"/><path d="M90 15l7-5V64h-7z" fill="#0c2a20"/><path d="M70 15l7-5h20l-7 5z" fill="#3f8166"/><path d="M70 15h20V64h-20z" fill="url(#fas)"/><path d="M70 15h20" stroke="#d9b870" stroke-width="1.200"/><rect class="y" x="74.0" y="21" width="4" height="5" style="--d:220ms"/><rect class="w" x="82.0" y="21" width="4" height="5" style="--d:220ms"/><rect class="y" x="74.0" y="30" width="4" height="5" style="--d:165ms"/><rect class="w" x="82.0" y="30" width="4" height="5" style="--d:165ms"/><rect class="y" x="74.0" y="39" width="4" height="5" style="--d:110ms"/><rect class="y" x="82.0" y="39" width="4" height="5" style="--d:110ms"/><rect class="w" x="74.0" y="48" width="4" height="5" style="--d:55ms"/><rect class="w" x="82.0" y="48" width="4" height="5" style="--d:55ms"/></svg><span>Yölim</span></a><a href="#ish"><svg viewBox="0 0 114 64" aria-hidden="true"><path d="M60 20l7-5V64h-7z" fill="#0c2a20"/><path d="M22 20l7-5h38l-7 5z" fill="#3f8166"/><path d="M22 20h38V64h-38z" fill="url(#fas)"/><path d="M22 20h38" stroke="#d9b870" stroke-width="1.200"/><rect class="y" x="27.0" y="26" width="4" height="5" style="--d:165ms"/><rect class="y" x="35.0" y="26" width="4" height="5" style="--d:165ms"/><rect class="w" x="43.0" y="26" width="4" height="5" style="--d:165ms"/><rect class="w" x="51.0" y="26" width="4" height="5" style="--d:165ms"/><rect class="w" x="27.0" y="35" width="4" height="5" style="--d:110ms"/><rect class="w" x="35.0" y="35" width="4" height="5" style="--d:110ms"/><rect class="w" x="43.0" y="35" width="4" height="5" style="--d:110ms"/><rect class="y" x="51.0" y="35" width="4" height="5" style="--d:110ms"/><rect class="w" x="27.0" y="44" width="4" height="5" style="--d:55ms"/><rect class="w" x="35.0" y="44" width="4" height="5" style="--d:55ms"/><rect class="y" x="43.0" y="44" width="4" height="5" style="--d:55ms"/><rect class="y" x="51.0" y="44" width="4" height="5" style="--d:55ms"/><path d="M84 64V12M84 14l22 5M84 14l-16 5M84 9v5M68 17h40M100 17v14" stroke="#c6a15b" stroke-width="1.500" fill="none"/><path d="M97 31h6v5h-6z" fill="#c6a15b"/><path d="M81 64h6M81.500 24l5 6M86.500 24l-5 6M81.500 36l5 6M86.500 36l-5 6M81.500 48l5 6M86.500 48l-5 6" stroke="#8d7140" stroke-width=".9"/></svg><span>Loyihalar</span></a><a href="#orgataman"><svg viewBox="0 0 114 64" aria-hidden="true"><path d="M97 34l7-4v34h-7z" fill="#0c2a20"/><path d="M13 34h84v30H13z" fill="url(#fas)"/><path d="M9 34L55 12l46 22z" fill="#245e48"/><path d="M9 34L55 12l46 22" fill="none" stroke="#d9b870" stroke-width="1.300"/><circle class="w" cx="55" cy="26" r="4" style="--d:330ms"/><path d="M17 37h4v24h-4z" fill="#5d9d82"/><path d="M31 37h4v24h-4z" fill="#5d9d82"/><path d="M45 37h4v24h-4z" fill="#5d9d82"/><path d="M59 37h4v24h-4z" fill="#5d9d82"/><path d="M73 37h4v24h-4z" fill="#5d9d82"/><path d="M87 37h4v24h-4z" fill="#5d9d82"/><rect class="w" x="25" y="41" width="6" height="14" style="--d:140ms"/><rect class="y" x="39" y="41" width="6" height="14" style="--d:70ms"/><rect class="w" x="53" y="41" width="6" height="23" style="--d:0ms"/><rect class="w" x="67" y="41" width="6" height="14" style="--d:70ms"/><rect class="w" x="81" y="41" width="6" height="14" style="--d:140ms"/><path d="M10 61h90v3H10z" fill="#3f8166"/></svg><span>Nimani örgataman</span></a><a href="#aloqa"><svg viewBox="0 0 114 64" aria-hidden="true"><path d="M42 40l7-5V64h-7z" fill="#0c2a20"/><path d="M18 40l7-5h24l-7 5z" fill="#3f8166"/><path d="M18 40h24V64h-24z" fill="url(#fas)"/><path d="M18 40h24" stroke="#d9b870" stroke-width="1.200"/><rect class="w" x="20.0" y="46" width="4" height="5" style="--d:55ms"/><rect class="w" x="28.0" y="46" width="4" height="5" style="--d:55ms"/><rect class="y" x="36.0" y="46" width="4" height="5" style="--d:55ms"/><path d="M78 26l7-5V64h-7z" fill="#0c2a20"/><path d="M48 26l7-5h30l-7 5z" fill="#3f8166"/><path d="M48 26h30V64h-30z" fill="url(#fas)"/><path d="M48 26h30" stroke="#d9b870" stroke-width="1.200"/><rect class="w" x="53.0" y="32" width="4" height="5" style="--d:165ms"/><rect class="w" x="61.0" y="32" width="4" height="5" style="--d:165ms"/><rect class="w" x="69.0" y="32" width="4" height="5" style="--d:165ms"/><rect class="w" x="53.0" y="41" width="4" height="5" style="--d:110ms"/><rect class="y" x="61.0" y="41" width="4" height="5" style="--d:110ms"/><rect class="y" x="69.0" y="41" width="4" height="5" style="--d:110ms"/><rect class="y" x="53.0" y="50" width="4" height="5" style="--d:55ms"/><rect class="w" x="61.0" y="50" width="4" height="5" style="--d:55ms"/><rect class="w" x="69.0" y="50" width="4" height="5" style="--d:55ms"/><path d="M63 26V9" stroke="#c6a15b" stroke-width="1.600"/><circle cx="63" cy="8" r="2.200" fill="#f0cf86"/><path class="t" d="M57 13a8 8 0 0 1 0-10M69 13a8 8 0 0 0 0-10M53 16a13 13 0 0 1 0-16M73 16a13 13 0 0 0 0-16" fill="none" stroke="#e3c990" stroke-width="1.200"/></svg><span>Boğlaniş</span></a></div></div></nav>
+<main>
+<section id="top"><div class="in">
+<div class="t"><p>Assalomu alaykum, men</p><h1>Abdulloh Xafizov</h1><p class="role">Sotuv bölimi rahbari (ROP)</p><p class="olti"><strong>6 oy</strong><span>Call operatorlikdan — Sotuv bölimi rahbarligigaça</span></p>
+<p>Toşkentda Bir Group kompaniyasida faoliyat olib boraman:</p>
+<div class="soha info"><h3><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 10h34v23H7zM3 39h42M21 16l8 5.500-8 5.500z"/></svg>Infobiznes</h3><p>Kurslar sotuvi:</p><div class="tur"><span>Sun’iy intellekt</span><span>Oilaviy-ma’rifiy</span><span>Marketplace</span></div></div>
+<div class="soha qur"><h3><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 42V20h15v22M22 42V8h19v34M3 42h42M12 27h5M12 34h5M28 15h2M34 15h2M28 23h2M34 23h2M28 31h2M34 31h2"/></svg>Quriliş</h3><p>Uch loyiha, uch bosqiç:</p><ol>
+<li><b>Qöqon</b>Sabum Group, sotuv menejeri</li>
+<li><b>Samarqand viloyati, Kattaqörğon</b>Humo Group, sotuv bölimi rahbari (ROP)</li>
+<li class="now"><b>Toşkent</b>Serix Boçka Resort, sotuv bölimi rahbari (ROP)</li></ol></div>
+</div>
+<img id="portret" src="portret.jpg" width="1000" height="1000" alt="Abdulloh Xafizov, orqa fonda Bir Group belgisi va quriliş kranlari">
+</div></section>
+<section id="orgataman" class="band"><div class="in"><h2>Nimani örgataman</h2><div id="jild"><a href="#raqam"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 14h4M11 24h4M11 34h4M21 14h16M21 24h16M21 34h16"/></svg><span><b>Savdo metodikalari</b>SPIN, SEMN, SOPRANO</span><em>Oçiş</em></a><a href="#suhbat"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 12h28v19H23l-8 7v-7h-5zM17 19h14M17 25h9"/></svg><span><b>Call skript</b>Salomlaşişdan uçraşuvgaça, 7 bosqiç</span><em>Oçiş</em></a><a href="#etiroz"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 18a6 6 0 1 1 9 5c-2 1.500-3 3-3 5M24 35v.5"/></svg><span><b>E’tirozlar</b>“Qimmat ekan”, “Öylab köraman” va boşqalar</span><em>Oçiş</em></a><a href="#usul"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="17" r="6"/><path d="M12 37c1-8 6-11 12-11s11 3 12 11"/></svg><span><b>Işlaş uslubim</b>Jamoa, hisobot, KPI va AI yordamçi</span><em>Oçiş</em></a></div></div></section>
+
+<style>
+#raqam{background:#0a4231;color:#fff}#raqam strong{color:#f0cd7c}
+#raqam .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+#raqam strong{display:block;font:700 clamp(44px,8vw,92px)/1 Unbounded,sans-serif;margin-bottom:10px}
+@media(max-width:640px){#raqam .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+
+<style>
+#men{position:relative;z-index:0;counter-reset:q}#men h2{max-width:18em;margin-bottom:72px}
+.bq{counter-increment:q;position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--p);color:var(--k);border-radius:10px;margin-bottom:96px;box-shadow:inset 0 1px 0 #ffffff33,0 7px 0 var(--e),0 26px 38px #00000080}
+.bq:last-child{margin-bottom:28px}
+.bq:not(:last-child)::after{content:"";position:absolute;left:calc(50% - 1px);top:calc(100% + 7px);width:2px;height:89px;background:#c6a15b;z-index:-1}
+.bq::before{content:counter(q);position:absolute;z-index:2;top:-32px;left:clamp(18px,4vw,44px);width:64px;height:64px;display:grid;place-items:center;border-radius:8px;background:#071c15;color:#f2f0e6;border:1px solid #c6a15b;font-weight:700;font-size:40px;line-height:1;box-shadow:0 10px 18px #00000066}
+.bq .foto{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;border-radius:10px 0 0 10px}.bq.ong .foto{order:2;border-radius:0 10px 10px 0}
+.bq .matn{padding:64px clamp(20px,4vw,48px) 44px;align-self:center}.bq.ong .matn{padding-top:72px}
+.bq h3{font-size:clamp(34px,4.8vw,54px);line-height:1;margin-bottom:20px}.bq .matn b{display:block;font-size:24px;line-height:1.2}.bq .matn p{color:var(--s);margin-top:4px}
+.bq .matn b:not(:first-of-type){margin-top:18px;padding-top:18px;border-top:1px solid var(--l)}
+.bq figure{margin:0 0 22px;text-align:center}.bq figure svg{display:block;width:120px;height:auto;margin:0 auto 10px;border-radius:5px;box-shadow:0 5px 0 #00000038,0 10px 18px #00000040}.bq figure img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 5px 0 #00000038}.bq figcaption{margin-top:12px;font-size:17px}.bq p+figure{margin:24px 0 0}.bq .zina{order:3}
+.b1{--p:#16402f;--e:#0a2a1e}.b2{--p:#1a3447;--e:#0d2130}.b3{--p:#3f3526;--e:#231c12}.b4{--p:#0f3427;--e:#8d7140}
+.bq{--k:#f2f0e6;--s:#c3d0c8;--l:#ffffff33}.b3{--s:#d9d0bf}
+.zina{grid-column:1/-1;list-style:none;margin:0;padding:52px clamp(14px,3vw,36px) 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end}
+.zina img{display:block;width:100%;aspect-ratio:1;height:auto;object-fit:cover;border-radius:6px 6px 0 0}
+.zina div{display:flex;flex-direction:column;min-height:calc(236px + var(--q)*46px);padding:14px 12px 0;background:#1b4a39;border-top:2px solid #c6a15b;line-height:1.2}
+.zina b{font-size:20px;color:#e3c990}.zina strong{font-size:18px;margin-top:8px}.zina span{font-size:17px;color:#d6e6dd;margin-top:4px}
+.zina i{flex:1;min-height:20px;margin:14px -12px 0;background:repeating-linear-gradient(0deg,#1b4a39 0 7px,#0000 7px 16px),repeating-linear-gradient(90deg,#1b4a39 0 9px,#0000 9px 20px),#0d2f23}
+.zina li:last-child i{background:repeating-linear-gradient(0deg,#1b4a39 0 7px,#0000 7px 16px),repeating-linear-gradient(90deg,#1b4a39 0 9px,#0000 9px 20px),#e3c27d}
+@media(max-width:700px){.bq{grid-template-columns:minmax(0,1fr)}.bq .foto,.bq.ong .foto{order:0;min-height:0;aspect-ratio:1.15;border-radius:10px 10px 0 0}.bq .matn,.bq.ong .matn{padding-top:32px;padding-bottom:36px}
+.zina{grid-template-columns:minmax(0,1fr);gap:12px;padding:8px 16px 24px}.zina li{display:grid;grid-template-columns:104px minmax(0,1fr)}.zina img{border-radius:6px 0 0 6px;height:100%;aspect-ratio:auto;min-height:104px;background:#fff;object-fit:contain}.zina li:nth-child(-n+2) img{background:#04156b}.zina li:nth-child(3) img{background:#0a4a44}.zina div{min-height:0;padding:12px 14px;border-top:0;border-left:4px solid #c6a15b}.zina i{display:none}}
+</style>
+<section id="men" class="band"><div class="in"><h2>Davlat işidan — Savdo bölimi rahbarligigaça bölgan yölim</h2>
+<article class="bq b1"><header><div><h3>Talabalik davrim</h3><p class="joy"><svg viewBox="0 0 90 60" role="img" aria-label="Rossiya bayroği"><path fill="#fff" d="M0 0h90v20H0z"/><path fill="#0039a6" d="M0 20h90v20H0z"/><path fill="#d52b1e" d="M0 40h90v20H0z"/></svg><span>Rossiya Federatsiyasi<br>Irkutsk şahri</span></p></div></header><div class="diplom"><img class="foto" src="universitet.jpg" width="900" height="886" loading="lazy" alt="Abdulloh Xafizov diplomi bilan Baykal davlat universiteti oldida"><div class="izoh"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 19L24 10l20 9-20 9zM12 23v10c6 6 18 6 24 0V23M44 19v12"/></svg><div><b>Baykal davlat universiteti</b><p><span style="white-space:nowrap">Xalqaro aloqalar yönalişi</span><br>Bakalavriat</p></div></div></div><div class="matn">
+<div class="manzara jonli"><img src="baykal.jpg" width="1080" height="605" loading="lazy" alt="Baykal davlat universiteti binosi, Irkutsk"><div class="osm" aria-hidden="true"><i class="bulut" style="--i:0;top:2%"></i><i class="bulut" style="--i:1;top:16%;scale:.75"></i></div></div></div></article>
+<article class="bq ong b2"><header><div><h3>Davlat işidagi faoliyatim</h3><p class="joy">Irkutsk şahri, öqiş bilan bir vaqtda</p></div><svg id="davlat" class="manzara" viewBox="0 0 480 178" role="img" aria-label="Kechki davlat binosi va Özbekiston bayroği"></svg></header><img class="foto" src="konsul.jpg" width="900" height="886" loading="lazy" alt="Abdulloh Xafizov Irkutskdagi ofisda, iş stolida"><div class="matn">
+<b>Konsul yordamçisi</b><p>Özbekiston Respublikasi Kambağallikni qisqartiriş va bandlik vazirligining Irkutsk şahridagi ofisi.</p></div></article>
+<article class="bq b3"><header><div><h3>Mehmonxona boşqaruvi</h3><p class="joy">BYOND kompaniyasi</p></div><svg id="mehmon" class="manzara" viewBox="0 0 480 178" role="img" aria-label="Mehmonxona qabulxonasi: jiringlayotgan qönğiroqça, kalitlar va çiroq"></svg></header><img class="foto" src="byond.jpg" width="565" height="353" loading="lazy" alt="BYOND mehmonxonasi binosi"><div class="matn">
+<b>Qabulxona administratori</b><p>Mehmonlarni kutib oliş va joylaştiriş</p><b>Mehmonxona boşqaruvçisi</b><p>Ikkita mehmonxonada işlaganman</p></div></article>
+<article class="bq ong b4"><header><div><h3>Bir Group</h3><p class="joy">2026-yil iyundan hozirgaça</p></div><svg id="qurilish" class="manzara" viewBox="0 0 480 178" role="img" aria-label="Kran ostida kotarilayotgan bino va sotuv grafigi bor reklama ekrani"></svg></header><img class="foto" src="bir-group-ofis.jpg" width="960" height="640" loading="lazy" alt="Bir Group binosi keçqurun, yoritilgan yozuvi bilan"><div class="matn">
+<b style="font-size:clamp(27px,3vw,36px)">Grant öquvçisidan — Sotuv bölimi rahbarigaça</b></div>
+<ol class="zina">
+<li style="--q:0"><img src="bir-talim.jpg" loading="lazy" alt="Bir Ta’lim logotipi"><div><b>Grant sohibi</b><strong>Bir Ta’lim</strong><span>Sotuv menejeri yönalişi<br>2 oylik öqiş</span><i aria-hidden="true"></i></div></li>
+<li style="--q:1"><img src="bir-group-logo.jpg" loading="lazy" alt="Bir Group logotipi"><div><b>Call operator</b><strong>Bir Group</strong><span>Sun’iy intellekt, oilaviy-ma’rifiy va marketplace kurslari sotuvi</span><i aria-hidden="true"></i></div></li>
+<li style="--q:2"><img src="sabum.jpg" loading="lazy" alt="Sabum Group logotipi"><div><b>Sotuv menejeri</b><strong>Sabum Group, Qöqon</strong><span>Qöqon City loyihasi</span><i aria-hidden="true"></i></div></li>
+<li style="--q:3"><img src="humo.jpg" loading="lazy" alt="Humo Group logotipi"><div><b>Sotuv bölimi rahbari (ROP)</b><strong>Humo Group, Kattaqörğon</strong><span>Bulvar Avenue loyihasi</span><i aria-hidden="true"></i></div></li>
+<li style="--q:4"><img src="bocka.jpg" loading="lazy" alt="Serix Boçka Resort logotipi"><div><b>Sotuv bölimi rahbari (ROP)</b><strong>Serix Boçka Resort, Toşkent</strong><span>Hozirgi işim</span><i aria-hidden="true"></i></div></li>
+</ol></article>
+</div></section>
+
+<style>
+#ish{background:var(--deep);padding-right:0}#ish .hd{display:flex;gap:12px;align-items:start;justify-content:space-between;padding-right:max(5vw,18px)}
+.ar{display:flex;gap:8px}.ar button{width:48px;padding:0;font-size:22px}
+#car{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(5vw,18px) 16px 4px;scrollbar-width:thin;scrollbar-color:var(--coral) transparent}
+#car article{flex:0 0 min(84%,520px);scroll-snap-align:start;background:var(--mid);border-radius:18px;overflow:hidden}
+#car svg{display:block;width:100%;height:190px}#car .duo{display:grid;grid-template-columns:16fr 9fr;gap:3px;margin:0}#car{align-items:flex-start}#car .duo img,#car .keng{display:block;width:100%;height:auto}#car img[src="bulvar-maket.jpg"]{aspect-ratio:4/3;object-fit:cover;object-position:50% 62%}#car .tik{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:start;align-content:start}#car .tik video{display:block;width:100%;height:auto;background:#04120d}#car .uch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0;padding:26px 24px;background:#e9e5d8}#car .uch img{display:block;width:100%;height:auto;border-radius:50%}@media(max-width:760px){#car .tik div{padding:16px 14px}#car .uch{gap:12px;padding:20px 16px}}#car div{padding:22px 24px 28px}#car p,#car ol{margin:10px 0 0;color:var(--soft)}#car ol{padding-left:22px}#car small{display:block;margin-bottom:6px;color:#0e6b4a;font-weight:700}
+</style>
+<section id="ish" class="band"><div class="in"><div class="hd"><h2>Loyihalarim</h2></div>
+<div id="lst">
+<a href="#serix-bocka"><img src="bocka-video.jpg" alt=""><span><b>Serix Boçka Resort</b>Hozirgi loyiha, Toşkent viloyati</span></a>
+<a href="#bulvar-avenue"><img src="bulvar.jpg" alt=""><span><b>Bulvar Avenue</b>Humo Group, Kattaqörğon</span></a>
+<a href="#qoqon-city"><img src="qoqon-city.jpg" alt=""><span><b>Qöqon City</b>Sabum Group, Qöqon</span></a>
+<a href="#kurslar"><img src="ai-fabrika.jpg" alt=""><span><b>Kurslar sotuvi</b>Sun’iy intellekt, oilaviy-ma’rifiy va marketplace</span></a>
+<a href="#abdullohsales"><img src="abdullohsales.jpg" alt=""><span><b>Abdullohsales</b>Şaxsiy brend, Telegram va Instagram</span></a>
+</div>
+<div id="car">
+<article id="serix-bocka"><video class="keng" controls playsinline preload="none" poster="bocka-video.jpg" width="1280" height="720" style="margin-bottom:3px" aria-label="Serix Boçka Resort loyihasining 3D videosi"><source src="bocka-video.mp4" type="video/mp4"></video><figure class="duo"><img src="bocka-ofis.jpg" width="1080" height="810" loading="lazy" alt="Serix Boçka Resort sotuv ofisi, örtada loyiha maketi"><img src="bocka-maket.jpg" width="720" height="960" loading="lazy" alt="Serix Boçka Resort maketi: binolar, basseyn va futbol maydoni"></figure><div><small>Hozirgi loyiha</small><h3>Serix Boçka Resort</h3><p>Toşkent viloyati, Böstonliq tumani, Çorvoq dam oliş maskanidagi Boçka hududida qurilayotgan loyiha. Sotuv bölimi rahbariman: operatorlar va menejerlar işini boşqaraman, skriptlarni yozaman, qönğiroqlarni tahlil qilaman.</p></div></article>
+<article id="bulvar-avenue"><video class="keng" controls playsinline preload="none" poster="bulvar.jpg" width="1280" height="720" aria-label="Bulvar Avenue loyihasining 3D videosi"><source src="bulvar.mp4" type="video/mp4"></video><img class="keng" src="bulvar-maket.jpg" width="637" height="796" loading="lazy" style="margin-top:3px" alt="Bulvar Avenue maketi Humo Group ofisida, yoritilgan binolar"><div><small>Yakunlangan loyiha, Humo Group</small><h3>Bulvar Avenue</h3><p>Kattaqörğon şahridagi 4 blok, 221 xonadonli loyiha. Sotuv bölimi rahbari (ROP) sifatida narx taklifi, KPI tizimi va raqobatçilar tahlili ustida işladim.</p></div></article>
+<article id="qoqon-city" class="tik"><video controls playsinline preload="none" poster="qoqon-city.jpg" width="704" height="1280" aria-label="Qöqon City loyihasi videosi"><source src="qoqon-city.mp4" type="video/mp4"></video><div><small>Yakunlangan loyiha, Sabum Group</small><h3>Qöqon City</h3><p>Qöqon şahrida qurilayotgan Qöqon City loyihasida sotuv menejeri bölib işlaganman.</p></div><img class="keng" src="qoqon-maket.jpg" width="1080" height="810" loading="lazy" style="grid-column:1/-1;margin-top:3px" alt="Qöqon City maketi Sabum ofisida"></article>
+<article id="kurslar"><figure class="uch"><img src="ai-fabrika.jpg" width="400" height="400" loading="lazy" alt="AI Fabrika logotipi"><img src="mahmudiylar.jpg" width="400" height="400" loading="lazy" alt="Mahmudiylar oilasi logotipi"><img src="market.jpg" width="400" height="400" loading="lazy" alt="Market logotipi"></figure><div><small>Yakunlangan loyihalar</small><h3>Kurslar sotuvi</h3><ol><li>Sun’iy intellekt kursi sotuvi</li><li>Oilaviy-ma’rifiy kurslar sotuvi</li><li>Marketplace böyiça sotuvlar</li></ol></div></article>
+<article id="abdullohsales"><img class="keng" src="abdullohsales.jpg" width="1040" height="496" loading="lazy" alt="AbdullohSales logotipi"><div><small>Şaxsiy brend</small><h3>Abdullohsales</h3><p>Telegram va Instagramda savdo menejerlari uçun sahifa. Öz tajribam, kuzatuvlarim va maslahatlarim bilan bölişib boraman.</p></div></article>
+
+</div></div></section>
+
+<style>
+#suhbat h3{font-size:clamp(20px,3vw,28px);margin-bottom:22px}#suhbat .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+#tabs{display:grid;gap:8px}#tabs button{text-align:left;background:#e4ebe7;color:var(--ink)}#tabs button[aria-pressed=true]{background:var(--coral);color:#fff}
+.ph{background:#0a4231;color:#fff;border-radius:28px;padding:22px;min-height:340px;display:flex;flex-direction:column;gap:12px}
+.ph p{padding:12px 16px;border-radius:16px;max-width:88%}.ph .m{color:#062b15;background:#e8c877;align-self:end}.ph .c{color:#062b15;background:#fff;align-self:start}.ph b{font-family:Unbounded;font-size:16px}
+.ph small{color:#c3d5cc;margin-top:auto}
+@media(max-width:760px){#suhbat h3{font-size:clamp(20px,3vw,28px);margin-bottom:22px}#suhbat .g{grid-template-columns:minmax(0,1fr)}#tabs{grid-template-columns:1fr 1fr}#tabs button{padding:10px 14px}}
+</style>
+<section id="raqam" class="band"><div class="in"><div class="yul"><h2>Sotuvçilarga nimani örgataman</h2><p>3 ta savdo metodikasi: sotuv menejerlari va call operatorlar uçun</p></div>
+<div class="met"><h3>SPIN</h3><p>Mijozning haqiqiy ehtiyojini savollar bilan oçiş</p><ol style="--n:4"><li><b>S</b>Vaziyat</li><li><b>P</b>Muammo</li><li><b>I</b>Oqibat</li><li><b>N</b>Yeçim qiymati</li></ol></div>
+<div class="met"><h3>SEMN</h3><p>Mijozni sotuv ofisiga taklif qiliş</p><ol style="--n:4"><li><b>1</b>Noyob taklif</li><li><b>2</b>Katta maket</li><li><b>3</b>Xonadon tanlaş</li><li><b>4</b>3D köriniş</li></ol></div>
+<div class="met"><h3>SOPRANO</h3><p>Ehtiyojni 7 tomondan tekşiriş</p><ol style="--n:7"><li><b>S</b>Vaziyat</li><li><b>O</b>Tajriba</li><li><b>P</b>Muammo</li><li><b>R</b>Qaror</li><li><b>A</b>Muqobillar</li><li><b>N</b>Nozik jihatlar</li><li><b>O</b>Muddat</li></ol></div>
+</div></section>
+
+<section id="suhbat" class="band"><div class="in"><h2>Birinçi qönğiroqdan ofisgaça: call operatorlar uçun skript</h2><p style="margin:-8px 0 24px;color:var(--soft)">Suhbatning yagona maqsadi: mijozni sotuv ofisiga uçraşuvga yoziş.</p><div class="g"><div id="tabs"></div><div class="ph" id="ph" aria-live="polite"></div></div></div></section>
+
+<style>
+#etiroz{background:#0e6b4a;color:#fff}#etiroz h2{font-size:clamp(20px,3vw,28px)}#ob{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+#ob button{background:#ffffff24;color:#fff}#ob button[aria-pressed=true]{background:var(--lamp);color:#10291f}
+#an{max-width:900px;min-height:300px;margin-bottom:18px}#an .fo{margin-bottom:14px;font-weight:700;color:#f0cd7c}#an div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:6px 20px;padding:16px 0;border-top:1px solid #c6a15b55}#an b{color:#f0cd7c;font-size:17px}#an span{font-size:clamp(18px,2.4vw,22px);line-height:1.45}@media(max-width:560px){#an div{grid-template-columns:minmax(0,1fr)}}#etiroz small{color:#d5e5dd}
+</style>
+<section id="etiroz" class="band"><div class="in"><h2>Mijoz ikkilansa, nima deyman?</h2><p style="margin:-10px 0 22px">Avval mijozga qöşilamiz, keyin asoslaymiz yoki savol beramiz. Yakuni doim bitta: ofisga taklif.</p><div id="ob"></div><div id="an" aria-live="polite"></div><small>Namuna javoblar</small></div></section>
+
+<style>
+#usul .u{background:#edf2ef;border-radius:18px;overflow:hidden;padding-bottom:24px}#usul .u>*:not(svg){margin-inline:22px}#usul svg{display:block;width:100%;height:auto;margin-bottom:20px}
+#usul .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}#usul p{color:var(--soft);margin-top:8px}
+@media(max-width:900px){#usul .g{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){#usul .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="usul" class="band"><div class="in"><h2>Sotuv bölimi bilan qanday işlayman</h2><div class="g">
+<div class="u"><img src="call-operator.jpg" width="960" height="600" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 20px" alt="Operator iş stoli: quloqçin, noutbuk va Bir Group daftari"><h3>Call operatorlar</h3><p>Qönğiroqlarini AI yordamçi orqali tinglayman va har biriga xulosa beraman.</p></div>
+<div class="u"><img src="menejerlar.jpg" width="960" height="600" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 20px" alt="Abdulloh Xafizov ofisda, noutbuk oldida"><h3>Menejerlar</h3><p>Mijozlar bilan suhbatlarini tinglab, qayerda xato qilayotganini tuşuntirib beraman.</p></div>
+<div class="u"><img src="hisobotlar.jpg" width="960" height="600" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 20px" alt="Iş stoli: noutbuk va CRM tizimi ochiq monitor"><h3>Hisobotlar</h3><p>Rahbariyat söragan hisobotlarni öz vaqtida va kamçiliksiz topşiraman.</p></div>
+<div class="u"><svg id="tarozi" class="manzara" viewBox="0 0 320 200" role="img" aria-label="Tilla tarozi: ikki pallasida jamoa teng turibdi"></svg><h3>Adolat</h3><p>Jamoa boşqaruvida hammaga adolatli bölişga harakat qilaman.</p></div>
+<div class="u"><img src="raqam.jpg" width="960" height="600" loading="lazy" style="display:block;width:100%;height:auto;margin:0 0 20px" alt="Bir Group binosi va qurilayotgan uylar, quyoş botişi"><h3>Raqam bilan boşqaruv</h3><p>CRM va KPI: har bir lid qayerda turgani va kim nima qilgani körinib turadi.</p></div>
+<div class="u miya"><video controls playsinline preload="none" poster="miya.jpg" width="1080" height="1920" aria-label="Ikkinçi miyam videosi"><source src="miya.mp4" type="video/mp4"></video><div><h3>AI yordamçi</h3><p>Telegramdagi şaxsiy yordamçim hisobot va hujjatlar bilan işlaşni tezlaştiradi.</p><p style="margin-top:14px;padding-top:12px;border-top:1px solid #c6a15b55"><b style="color:#d9ba7c">25.12.2026</b> Ikkinçi miyam yaratildi. Tizimi tayyor, endi uni har kuni yangi bilim, tajriba va loyihalarim bilan boyitib boryapman.</p></div></div>
+</div></div></section>
+
+<style>
+#aloqa{background:linear-gradient(#0e6b4a,#0a4231)}#aloqa h2{color:#fff}#aloqa .g{display:grid;gap:16px}
+#aloqa .k{display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px;background:#fff;border-radius:18px;padding:20px 24px}
+#aloqa svg{width:48px;height:48px;flex:none}#aloqa .k a{font:700 clamp(18px,3.4vw,32px)/1.2 Unbounded,sans-serif;color:var(--ink);text-decoration:none;flex:1 1 220px;overflow-wrap:anywhere}
+footer{background:#072f23;padding:22px max(5vw,18px)}footer small{color:#d5e5dd}
+</style>
+<section id="aloqa" class="band"><div class="in"><h2>Men bilan boğlaniş</h2><div class="g">
+<div class="k"><svg viewBox="0 0 48 48" role="img" aria-label="Instagram"><rect width="48" height="48" rx="13" fill="#d62976"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="31.5" cy="16.5" r="2" fill="#fff"/></svg><a href="https://www.instagram.com/abdulloh_xafizov">abdulloh_xafizov</a><button data-c="abdulloh_xafizov">Nusxalaş</button></div>
+<div class="k"><svg viewBox="0 0 48 48" role="img" aria-label="Telegram"><rect width="48" height="48" rx="13" fill="#2a9fd8"/><path fill="#fff" d="M10 23.500L37 12.500c1.500-.5 2.500.4 2.100 2L34.700 35c-.4 1.600-1.500 2-2.900 1.200l-6.800-5-3.400 3.300c-.8.8-1.700.6-1.900-.6L18 27.500l-7.900-2.300c-1.300-.4-1.300-1.200-.1-1.700zM20 27l1 5.500 1.200-4.600L33 17.500z"/></svg><a href="https://t.me/Abdulloh_Xafizov">Abdulloh_Xafizov</a><button data-c="@Abdulloh_Xafizov">Nusxalaş</button></div>
+<div class="k"><svg viewBox="0 0 48 48" role="img" aria-label="Telefon"><rect width="48" height="48" rx="13" fill="#0e6b4a"/><path fill="#fff" d="M17 11l5 8-3 3c1.500 3 4 5.500 7 7l3-3 8 5c0 4-3 6-6 6C20 36 12 27 11 17c0-3 2-6 6-6z"/></svg><a href="tel:+998774796300">+998 77 479 63 00</a><button data-c="+998774796300">Nusxalaş</button></div>
+</div></div></section>
+</main>
+<style>
+#portret{display:block;width:100%;height:auto;border:1px solid #c6a15b80;border-radius:6px}#top{padding-bottom:clamp(28px,5vw,64px)}#top .in{align-items:center}#top .t{padding-bottom:0}@media(max-width:760px){#top .in{gap:28px}#top .t{padding-bottom:0}}
+/* jiddiy: töq yaşil, bosiq tilla */
+:root{color-scheme:dark;--bg:#071c15;--deep:#0a251c;--mid:#0e2f24;--ink:#f2f0e6;--soft:#a9bfb3;--coral:#c6a15b;--lamp:#c6a15b;--line:#c6a15b40}
+body{background:var(--bg)}
+nav{background:#071c15f7;border-bottom:1px solid var(--line)}
+button,.btn,nav .btn,#top .btn:not(.ghost){background:#c6a15b;color:#0b1f17;border-radius:4px}
+.ghost,#top .ghost,.ar button,#tabs button,#ob button{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px #c6a15b80;border-radius:4px}
+#top{background:linear-gradient(#071c15,#0c3527 70%,#164a38)}.role{color:#d9ba7c}#top li::before{background:#c6a15b;border-radius:0;width:8px;height:8px}
+#raqam{background:var(--deep);border-block:1px solid var(--line)}#raqam strong{color:#d9ba7c}
+.st{border-top:1px solid var(--line)}.st li::before{background:#c6a15b;border-radius:0;width:12px;height:12px;left:2px}.st li:not(:last-child)::after{background:var(--line)}.st li.now::before{background:#c6a15b;box-shadow:0 0 0 4px #c6a15b40}
+#ish{background:var(--deep)}#car article,#usul .u,#aloqa .k{background:var(--mid);border:1px solid var(--line);border-radius:6px}
+#car small{color:#d9ba7c}#car svg{filter:saturate(.55) brightness(.72)}
+#usul .u svg{background:#e4dfcf!important;filter:saturate(.7) brightness(.86)}
+#tabs button[aria-pressed=true],#ob button[aria-pressed=true]{background:#c6a15b;color:#0b1f17}
+.ph{background:var(--mid);border:1px solid var(--line);border-radius:6px}.ph p{border-radius:6px}.ph .m{background:#c6a15b;color:#0b1f17}.ph .c{background:#e9e5d8}
+#etiroz{background:#0c3527;border-block:1px solid var(--line)}
+#aloqa{background:var(--deep);border-top:1px solid var(--line)}#aloqa .k a{color:var(--ink)}#aloqa svg{filter:saturate(.6)}
+footer{background:#04120d}
+</style>
+
+<style>
+/* Times hamma joyda */
+body,h1,h2,h3,button,.btn,nav b,#raqam strong,.ph b,#aloqa .k a{font-family:"Times New Roman",Tinos,Times,serif}
+body{font-size:19px;line-height:1.5}button,.btn{font-size:18px}small,.st figcaption{font-size:16px}
+h1,h2{letter-spacing:-.01em}h2{font-size:clamp(32px,5.2vw,54px)}h3{font-size:25px}.st h3{font-size:27px}.st li b{font-size:21px}.role{font-size:23px}
+#top h1{font-size:clamp(44px,7.4vw,80px);line-height:1}#suhbat h3{font-size:clamp(24px,3.4vw,33px)}#etiroz h2{font-size:clamp(26px,3.6vw,36px)}.ph b{font-size:21px}#an b{font-size:20px}#an span{font-size:clamp(20px,2.6vw,25px)}#aloqa .k a{font-size:clamp(22px,3.8vw,37px)}
+/* birinçi ekran: ikki soha */
+.soha{margin-top:20px}.soha h3{font-size:24px;padding-bottom:6px;border-bottom:1px solid #c6a15b66;margin-bottom:10px}.soha ol{list-style:none;margin:0;padding:0;counter-reset:b}
+#top .soha li{counter-increment:b;position:relative;padding:0 0 14px 44px;line-height:1.3}#top .soha li:last-child{padding-bottom:0}.soha li b{display:block;font-size:20px}
+#top .soha li::before{content:counter(b);position:absolute;left:0;top:0;width:28px;height:28px;background:#0b2a1f;border:1px solid #c6a15b;color:#f2f0e6;display:grid;place-items:center;font-size:17px;z-index:1}#top .soha li.now::before{background:#c6a15b;color:#0b1f17;font-weight:700}
+.soha li:not(:last-child)::after{content:"";position:absolute;left:14px;top:28px;bottom:0;width:1px;background:#c6a15b}
+/* rasmlar qirqilmaydi: butun holida turadi */
+.bq .foto,.bq.ong .foto{width:calc(100% - 44px);height:auto;min-height:0;margin:22px;align-self:center;object-fit:contain;border-radius:8px;box-shadow:0 8px 18px #00000059}
+.b1,.b2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.b2{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+.bq header{grid-column:1/-1;order:-1;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px clamp(18px,4vw,40px) 18px calc(clamp(18px,4vw,44px) + 86px);border-bottom:1px solid var(--l)}
+.bq header h3{font-size:clamp(32px,5vw,56px);margin:0}.bq .joy{display:flex;align-items:center;gap:10px;margin-top:8px;color:var(--s);font-size:20px;line-height:1.2}.joy svg{flex:none;width:42px;height:28px;border-radius:3px}
+.bq header>svg{flex:none;width:140px;height:80px;fill:none;stroke:#d9b870;stroke-width:1.800;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:0}
+.bq.yon header>svg{animation:chiz 1.6s ease-out}@keyframes chiz{from{stroke-dashoffset:420}}
+/* diplomli surat va uning yozuvi bitta ramkada */
+.diplom{margin:22px;align-self:center;border:1px solid #c6a15b;border-radius:8px;overflow:hidden;background:#0a2a1e;box-shadow:0 8px 18px #00000059}.bq .diplom .foto{display:block;width:100%;margin:0;border-radius:0;box-shadow:none}
+.izoh{position:relative;display:flex;align-items:center;gap:16px;padding:18px 20px;border-top:3px solid #c6a15b}.izoh::before{content:"";position:absolute;left:32px;top:-16px;border:solid #0000;border-width:0 13px 14px;border-bottom-color:#c6a15b}.izoh svg{flex:none;width:50px;height:50px;fill:none;stroke:#e3c990;stroke-width:2.500;stroke-linejoin:round;stroke-linecap:round}.izoh b{display:block;font-size:26px;line-height:1.15}.izoh p{color:var(--s);margin-top:4px}
+@media(max-width:700px){.diplom{margin:14px}}
+/* bosqiçlar: derazalar pastdan tepaga, binodan binoga yonib boradi, keyin öçadi */
+.b4 .zina li i{position:relative;overflow:hidden;background:#0d2f23!important;animation:none!important}.b4 .zina i::before,.b4 .zina i::after{content:"";position:absolute;inset:0}
+.b4 .zina i::before{background:repeating-linear-gradient(90deg,#ffe39c 0 20px,#f3c566 20px 40px,#fff3cf 40px 60px,#e0ad4c 60px 80px);will-change:transform;animation:zinayon 11s calc(var(--q)*.8s) infinite backwards}
+.b4 .zina i::after{background:repeating-linear-gradient(0deg,#1b4a39 0 7px,#0000 7px 16px),repeating-linear-gradient(90deg,#1b4a39 0 9px,#0000 9px 20px)}
+.zina:not(.kor) i::before{animation-play-state:paused!important}
+@keyframes zinayon{0%{transform:translateY(100%);animation-timing-function:steps(8)}14%{transform:none;opacity:1}17%{opacity:.35}19%,52%{opacity:1}54%{opacity:.5}56%{opacity:1;transform:none;animation-timing-function:steps(8)}70%,100%{opacity:1;transform:translateY(100%)}}
+@media(max-width:700px){.b4 .zina li i{display:block;flex:none;height:33px;min-height:0;margin:12px -14px 0}}
+/* AI yordamçi: miya videosi butun holida, yozuvi yonida */
+#usul .u.miya{grid-column:1/-1;padding:0;display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:center}#usul .u.miya>*:not(svg){margin:0}#usul .miya video{display:block;width:100%;height:auto;background:#050409}#usul .miya>div{padding:28px clamp(22px,4vw,56px)}#usul .miya h3{font-size:clamp(28px,3.4vw,40px)}#usul .miya p{font-size:21px}
+@media(min-width:901px){#usul .g{grid-template-columns:repeat(6,minmax(0,1fr))}#usul .u{grid-column:span 2}#usul .u:nth-child(4),#usul .u:nth-child(5){grid-column:span 3}}@media(min-width:561px) and (max-width:900px){#usul .u:nth-child(5){grid-column:1/-1}}@media(max-width:640px){#usul .u.miya{grid-template-columns:minmax(0,1fr)}}
+/* adolat tarozisi */
+#usul .u #tarozi{background:#0a2a1e!important;filter:none}#tarozi .shy{transform-origin:160px 52px;animation:shayin 9s ease-in-out infinite}#tarozi .pa{animation:palla 9s ease-in-out infinite}#tarozi .pb{animation:pallb 9s ease-in-out infinite}#tarozi .nr{animation:nurla 9s infinite}
+@keyframes shayin{0%,50%,100%{transform:none}10%{transform:rotate(-6deg)}22%{transform:rotate(5deg)}32%{transform:rotate(-2.5deg)}41%{transform:rotate(1deg)}}@keyframes palla{0%,50%,100%{transform:none}10%{transform:translateY(9.4px)}22%{transform:translateY(-7.8px)}32%{transform:translateY(3.9px)}41%{transform:translateY(-1.6px)}}@keyframes pallb{0%,50%,100%{transform:none}10%{transform:translateY(-9.4px)}22%{transform:translateY(7.8px)}32%{transform:translateY(-3.9px)}41%{transform:translateY(1.6px)}}@keyframes nurla{0%,46%,100%{opacity:.35}58%,86%{opacity:1}}
+/* sarlavha yonidagi keng manzaralar */
+#qurilish .fl{animation:qavat .6s calc(.6s + var(--i)*.5s) backwards}#qurilish .us{transform-box:fill-box;transform-origin:50% 100%;animation:osish .8s calc(.4s + var(--i)*.25s) backwards}#qurilish .chz{stroke-dasharray:170;animation:chizil 1.4s 1.6s backwards}#qurilish .arv{animation:arava 6s ease-in-out infinite alternate}#qurilish .mil{animation:yulduz 1.6s infinite}
+@keyframes qavat{from{opacity:0;transform:translateY(-22px)}}@keyframes osish{from{transform:scaleY(0)}}@keyframes chizil{from{stroke-dashoffset:170}}@keyframes arava{to{transform:translateX(-84px)}}
+.bq.b1 header h3{white-space:nowrap}.b1 .joy span{white-space:nowrap}.b1 .joy{align-items:flex-start}
+.bq.b1 .matn{display:flex;flex-direction:column;justify-content:center;align-self:stretch;padding:0 22px 22px}
+@media(min-width:701px){.bq.b1{grid-template-columns:minmax(0,1fr)}.bq.b1 .diplom{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.bq.b1 .izoh{flex-direction:column;align-items:flex-start;justify-content:center;border-top:0;border-left:3px solid #c6a15b;padding:24px 32px}.bq.b1 .izoh::before{left:-15px;top:calc(50% - 13px);border-width:13px 14px 13px 0;border-color:#0000 #c6a15b}.bq.b1 .izoh svg{width:64px;height:64px}.bq.b1 .izoh b{font-size:clamp(26px,3vw,36px)}.bq.b1 .izoh p{font-size:21px;margin-top:8px}}@media(max-width:700px){.bq.b1 .matn{padding:0 14px 24px}.bq.b1 header h3{font-size:clamp(28px,8.4vw,44px)}}
+.jonli{position:relative;overflow:hidden;border:1px solid #c6a15b;border-radius:8px;box-shadow:0 8px 18px #00000059}.jonli img{display:block;width:100%;height:auto}
+.osm{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 47%,92.6% 48%,85% 43.3%,74% 43.3%,73.1% 33.9%,64.8% 31.9%,64.5% 27.2%,57% 26.7%,50.5% 23.8%,44% 26.7%,36.1% 26.7%,35.9% 31.9%,26.4% 33.5%,23.9% 35%,23.5% 44%,17.6% 46.8%,12% 49%,0 48.3%)}
+.bulut{position:absolute;left:0;width:36%;height:22%;will-change:transform;background:radial-gradient(closest-side,#fff,#fff0) 0 100%/62% 70% no-repeat,radial-gradient(closest-side,#fff,#fff0) 45% 0/52% 90% no-repeat,radial-gradient(closest-side,#fffc,#fff0) 100% 100%/60% 66% no-repeat;animation:suz calc(15s + var(--i)*6s) calc(-4s - var(--i)*19s) ease-in-out infinite alternate}
+@keyframes suz{from{transform:translateX(-35%)}to{transform:translateX(215%)}}
+#mehmon .qong{transform-origin:276px 140px;animation:jiring 1.8s 1s infinite}#mehmon .tug{animation:bosil 1.8s 1s infinite}#mehmon .tol{opacity:0;animation:tolqin 1.8s calc(1.08s + var(--i)*.16s) infinite}
+/* kalitlar tebranadi, mehmon kelib kalitini oladi, çiroq miltillaydi */
+#mehmon .kal{transform-box:fill-box;transform-origin:50% 0;animation:tebran 1.8s calc(1s + var(--i)*.09s) ease-in-out infinite}#mehmon .lampa{animation:miltil 6s infinite}
+#mehmon .mijoz{animation:mijoz 12s ease-in-out infinite}#mehmon .kalit{opacity:0;animation:kalit 12s ease-in-out infinite}
+@keyframes tebran{0%,70%,100%{transform:none}15%{transform:rotate(13deg)}32%{transform:rotate(-11deg)}48%{transform:rotate(6deg)}60%{transform:rotate(-3deg)}}@keyframes miltil{0%,44%,50%,100%{opacity:1}47%{opacity:.45}75%{opacity:.8}}
+@keyframes mijoz{0%{transform:translateX(150px)}22%,72%{transform:none}94%,100%{transform:translateX(150px)}}@keyframes kalit{0%,30%{opacity:0;transform:none}34%{opacity:1;transform:scale(1.25)}46%{transform:translate(90px,-42px) rotate(180deg)}58%,72%{opacity:1;transform:translate(172px,34px) rotate(360deg)}94%{opacity:1;transform:translate(322px,34px) rotate(360deg)}95%,100%{opacity:0;transform:translate(322px,34px)}}
+.manzara:not(.kor) *{animation-play-state:paused!important}
+@keyframes jiring{0%,3%,24%,100%{transform:none}5%,13%{transform:rotate(-2.500deg)}9%,17%{transform:rotate(2.500deg)}}@keyframes bosil{0%,8%,100%{transform:none}3%{transform:translateY(5px)}}@keyframes tolqin{0%,34%,100%{opacity:0}8%,18%{opacity:1}}
+.bq header>.manzara{display:block;flex:none;width:min(46%,480px);height:auto;border:1px solid #c6a15b;border-radius:8px;box-shadow:0 8px 18px #00000059}
+.bq header>svg.manzara{stroke:none;stroke-dasharray:none;animation:none}
+#davlat .dr{fill:#ffd98a}#davlat .yul{animation:yulduz 3s calc(var(--i)*.4s) infinite}#davlat .bl{animation:hilpir 2.4s calc(var(--i)*-.17s) ease-in-out infinite}
+.bq.yon #davlat .dr{animation:deraza .5s calc(.4s + var(--i)*.11s) backwards}
+@keyframes deraza{from{fill:#14303f}50%{fill:#fff}}@keyframes yulduz{50%{opacity:.2}}@keyframes hilpir{0%,100%{transform:translateY(-2px)}50%{transform:translateY(2.500px)}}
+@media(max-width:700px){.bq header:has(>.manzara){flex-wrap:wrap}.bq header>.manzara{width:100%}}
+.bq .matn,.bq.ong .matn{padding:26px clamp(18px,3.5vw,44px)}.b1 .matn{padding-left:6px}.b1 .matn b{font-size:27px}.b1 p+figure{margin:22px 0 0}
+.bq::before{transition:background .5s,color .5s}.bq.yon::before{background:#c6a15b;color:#0b1f17}
+.bq:not(:last-child)::after{transform-origin:top;transition:transform .9s .2s}
+.zina i{position:relative}.zina li:last-child i{animation:none}.bq.yon .zina li:last-child i{animation:yonish 1.4s steps(9) .4s backwards}@keyframes yonish{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@media(max-width:700px){.b1,.b2{grid-template-columns:minmax(0,1fr)}.bq .foto,.bq.ong .foto{width:calc(100% - 28px);margin:14px;aspect-ratio:auto;border-radius:8px}.bq .matn,.bq.ong .matn{padding:6px 20px 28px}.bq header{padding:44px 20px 16px}.bq header>svg{width:92px;height:auto}.bq .joy{font-size:18px}.zina{padding-top:0}}
+/* birinçi ekrandagi bölimlar */
+.olti{display:flex;align-items:center;gap:16px;margin:0 0 18px;padding:12px 0;border-block:1px solid #c6a15b66}.olti strong{font-size:44px;line-height:1;white-space:nowrap}.olti span{font-size:20px;line-height:1.2}
+.olti strong{flex:none}
+#jild{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:clamp(18px,3vw,30px);background:#0a251c;border:1px solid #c6a15b66;border-radius:10px;scroll-margin-top:110px}
+#jild h2{grid-column:1/-1;font-size:clamp(28px,4vw,40px);margin:0 0 6px}
+#jild a{display:flex;align-items:center;gap:16px;padding:14px 16px;background:#123a2c;border:1px solid #ffffff1f;border-radius:8px;color:#b9cabf;text-decoration:none;font-size:17px;line-height:1.25;transition:background .2s,border-color .2s}
+#jild a:last-child{grid-column:1/-1}#jild a:hover{background:#1b4a39;border-color:#c6a15b}
+#jild svg{flex:none;width:48px;height:48px;border-radius:8px;background:#071c15;fill:none;stroke:#e3c990;stroke-width:2.500;stroke-linecap:round;stroke-linejoin:round}
+#jild span{flex:1}#jild b{display:block;font-size:24px;line-height:1.15;color:#f2f0e6;margin-bottom:3px}
+#jild em{flex:none;font-style:normal;font-weight:700;padding:9px 16px;background:#c6a15b;color:#0b1f17;border-radius:4px}
+#qayt{position:fixed;right:16px;bottom:18px;z-index:6;padding:12px 18px;background:#071c15;border:1px solid #c6a15b;border-radius:6px;color:#f2f0e6;font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 8px 20px #00000080;visibility:hidden}#qayt.bor{visibility:visible}
+@media(max-width:1000px){#jild em{display:none}#jild a::after{content:"→";flex:none;font-size:24px;color:#e3c990}}
+@media(max-width:640px){#jild{grid-template-columns:minmax(0,1fr);gap:10px}}
+#raqam .in{display:block}#raqam .met{margin-top:30px}#suhbat h2{font-size:clamp(28px,4vw,42px)}
+/* metodikalar */
+#raqam{background:#0a251c;color:#f2f0e6;border-block:1px solid #c6a15b40}#raqam .in{gap:30px 48px}#raqam strong{color:#f2f0e6;font-size:clamp(56px,8vw,92px);letter-spacing:-.03em;margin-bottom:4px}
+#raqam .yul p{font-size:clamp(21px,2.6vw,27px);line-height:1.25;color:#c3d0c8}#raqam .met{grid-column:1/-1;border-top:1px solid #ffffff26;padding-top:22px}
+.met h3{font-size:28px;color:#f2f0e6}#raqam .met p{color:#a9bfb3}#raqam .met ol{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.met li{position:relative;padding-right:8px;font-size:18px;line-height:1.15}.met li b{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;margin-bottom:8px;background:#0a251c;border:1px solid #c6a15b;color:#f2f0e6;font-size:23px}
+.met li:not(:last-child)::before{content:"";position:absolute;top:22px;left:44px;right:0;height:1px;background:#c6a15b80}
+@media(max-width:640px){#raqam .met ol{grid-template-columns:minmax(0,1fr);gap:12px}.met li{display:flex;align-items:center;gap:14px;font-size:20px;padding:0}.met li b{margin:0;flex:none}.met li:not(:last-child)::before{top:44px;left:21px;right:auto;width:2px;height:12px}}
+.st figure.bay{margin-top:16px}.st figure.bay svg{margin:0 auto}.st .bay figcaption{font-size:19px;color:var(--ink)}
+/* menyu: tilla çiziqda turgan binolar, tanlangani qavatma-qavat yonadi */
+html{scroll-padding-top:104px}
+nav{padding:10px max(5vw,18px) 0;background:linear-gradient(#04120d,#0a2a1f 66px,#c6a15b 66px,#c6a15b 68px,#04120d 68px);border-bottom:1px solid #c6a15b40}
+nav::before{content:"";position:absolute;inset:18px 0 auto;height:48px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20260%2060%22%3E%3Cpath%20d%3D%22M0%2060V38h18v-8h14v14h16V24h20v18h22V32h12v-8h10v26h24V36h18v10h20V28h16v22h22V40h16V30h14v18h18V60z%22%20fill%3D%22%23123327%22/%3E%3C/svg%3E") 0 100%/208px 48px repeat-x;opacity:.75}
+nav .in{position:relative;align-items:flex-end}nav b{font-size:27px;line-height:1;padding-bottom:45px}
+#koca{display:flex;gap:10px}#koca a{position:relative;display:block;padding:0;color:#e9e6da;text-align:center;width:134px}
+#koca a::before{content:"";position:absolute;left:0;right:0;top:-10px;height:66px;background:radial-gradient(closest-side at 50% 100%,#f3cf7a4d,#f3cf7a00);opacity:0;transition:opacity .4s}
+#koca svg{position:relative;display:block;height:56px;width:auto;margin:0 auto}
+#koca .w{fill:#0a2219}#koca .y{fill:#a98a4b}#koca .w,#koca .y{transition:fill .15s var(--d,0ms)}#koca .t{opacity:.35;transition:opacity .4s}
+#koca span{padding-bottom:3px;display:grid;place-items:center;min-height:36px;margin-top:2px;font-size:19px;line-height:1.05;transition:color .3s}
+#koca a:hover::before,#koca a:focus-visible::before,#koca a[aria-current]::before,#koca a:hover .t,#koca a[aria-current] .t{opacity:1}
+#koca a:hover :is(.w,.y),#koca a:focus-visible :is(.w,.y),#koca a[aria-current] :is(.w,.y){fill:#ffdc8c}
+#koca a:hover span,#koca a[aria-current] span{color:#f6d68d}#koca a[aria-current] span{font-weight:700;box-shadow:inset 0 -3px 0 #c6a15b}
+@media(max-width:860px){#koca{gap:4px}#koca a{width:118px}nav b{font-size:24px}}
+@media(max-width:720px){nav b{display:none}nav a:not(.btn){display:block}nav{padding-inline:8px}#koca{flex:1;gap:2px}#koca a{flex:1 1 0;width:auto}#koca svg{width:100%}#koca span{font-size:16px}}
+</style>
+
+<style>
+/* A harfi şaklidagi uy: boş sahifaga qaytaradi */
+#uy{position:relative;z-index:1;display:grid;grid-template-columns:auto auto;column-gap:12px;margin-right:auto;padding:0;color:#f2f0e6}
+#uy svg{display:block;height:56px;width:64px;transition:filter .4s}#uy .harf{fill:none;stroke:#d9b870;stroke-width:5;stroke-linejoin:round;stroke-dasharray:170;animation:uychiz 1.2s ease-out}
+#uy .nur{fill:#5c4a26;transition:fill .4s}#uy .ust{fill:#3f8166;transform-box:fill-box;transform-origin:50% 100%;transition:fill .3s calc(var(--i)*.12s)}
+#uy strong{align-self:end;padding-bottom:9px;font-size:31px;line-height:1;letter-spacing:-.01em}#uy em{font-style:normal;color:#e3bd68}
+#uy span{grid-column:1/-1;display:flex;align-items:center;min-height:36px;margin-top:2px;font-size:19px;line-height:1.05;color:#e9e6da;transition:color .3s}
+html:not(:has(#oyna[open])) #uy .nur,#uy:hover .nur,#uy:focus-visible .nur{fill:#ffe39c}html:not(:has(#oyna[open])) #uy .ust,#uy:hover .ust,#uy:focus-visible .ust{fill:#ffdc8c}
+#uy:hover svg,html:not(:has(#oyna[open])) #uy svg{filter:drop-shadow(0 0 7px #f3cf7a80)}#uy:hover span{color:#f6d68d}
+#uy:hover .ust{animation:osish .5s calc(var(--i)*.13s) backwards}#uy:hover .harf{animation:uychiz2 .8s ease-out}
+@keyframes uychiz{from{stroke-dashoffset:170}}@keyframes uychiz2{from{stroke-dashoffset:170}}
+@media(max-width:860px){#uy strong{font-size:25px}}
+@media(max-width:720px){#uy{display:block;flex:0 0 56px;margin:0}#uy svg{width:100%}#uy strong{display:none}#uy span{justify-content:center;text-align:center;font-size:16px}}
+/* menyu kattaroq va pastroqda: binolar baland, tagida tugmalar, çiroq navbat bilan yurib turadi */
+html{--cz:92px;scroll-padding-top:164px}
+nav{padding:16px max(5vw,18px) 10px;background:linear-gradient(#04120d,#0a2a1f var(--cz),#c6a15b var(--cz),#c6a15b calc(var(--cz) + 2px),#04120d calc(var(--cz) + 2px))}
+nav::before{top:calc(var(--cz) - 48px)}nav::after{top:calc(var(--cz) - 9px)}
+#koca a{width:152px}#koca a::before{top:-16px;height:var(--cz)}#koca svg,#uy svg{height:76px;width:auto}
+#koca span{min-height:48px;margin-top:10px;padding:4px 8px;font-size:21px;font-weight:700;line-height:1;background:#123a2c;border:1.5px solid #c6a15b;border-radius:8px;box-shadow:0 3px 0 #8d7140;transition:background .4s,color .4s,transform .15s}
+#uy strong{font-size:36px;padding-bottom:14px}#uy span{min-height:48px;margin-top:10px;font-size:21px}#uy strong em{transition:color .5s,text-shadow .5s}
+#koca a.navbat::before,#koca a.navbat .t{opacity:1}#koca a.navbat :is(.w,.y){fill:#ffdc8c}#koca a.navbat svg{filter:drop-shadow(0 0 8px #f3cf7a99)}
+#koca a.navbat span{background:#1f5a45;color:#ffe7ad}
+#koca a:hover span,#koca a:focus-visible span,#koca a[aria-current] span{background:#c6a15b;color:#0b1f17;box-shadow:0 3px 0 #8d7140}#koca a:active span{transform:translateY(3px)}
+html #uy.navbat .nur{fill:#fff6d6!important}html #uy.navbat .ust{fill:#fff0b8!important}#uy.navbat .harf{stroke:#ffe39c}#uy.navbat strong em{color:#ffe39c;text-shadow:0 0 14px #f3cf7ab3}html #uy.sonik .nur{fill:#5c4a26!important}html #uy.sonik .ust{fill:#3f8166!important}
+@media(max-width:1040px){#koca a{width:124px}#koca span{font-size:18px}#uy strong{font-size:27px}}@media(max-width:860px){#koca a{width:112px}#uy{column-gap:6px}#uy strong{font-size:22px}}
+@media(max-width:720px){html{--cz:74px;scroll-padding-top:140px}nav{padding:14px 6px 8px}nav .in{gap:4px}#koca a{width:auto}#koca svg,#uy svg{height:60px;width:100%}#koca span{font-size:clamp(13px,3.9vw,17px);padding:3px 1px;min-height:44px}#uy{flex:0 0 52px}#uy span{font-size:14px;min-height:44px}}
+/* sariq nur yöq: tanlangan rasmning özi börtib, joyidan qözğaladi */
+nav::after,#koca a::before{display:none}nav{padding-top:22px}#koca svg,#uy svg{height:70px}
+#koca svg{transform-origin:50% 100%;transition:transform .45s cubic-bezier(.3,1.7,.5,1),opacity .5s}#koca a svg,#koca a.navbat svg,#koca a[aria-current] svg,#uy:hover svg,html:not(:has(#oyna[open])) #uy svg{filter:none!important}
+#koca a.navbat svg{transform:scale(1.1)}#koca a:hover svg,#koca a:focus-visible svg{transform:scale(1.18)}
+#koca a[aria-current]{z-index:2}#koca a[aria-current] svg{transform:scale(1.27);animation:bortiq .75s cubic-bezier(.3,.9,.4,1)}
+@keyframes bortiq{0%{transform:scale(1)}18%{transform:scale(1.12,.86)}48%{transform:translateY(-9px) scale(1.3,1.36)}70%{transform:translateY(0) scale(1.33,1.18)}100%{transform:scale(1.27)}}
+@media(max-width:720px){nav{padding-top:20px}#koca svg,#uy svg{height:54px}#koca a[aria-current] svg{transform:scale(1.18)}}
+/* bosilganda: odam zinadan çiqadi, kran buriladi, kitob varaqlanadi, xabar keladi */
+#koca svg{overflow:visible}#koca .varaq{opacity:0;transform-origin:57px 30px}#koca .strela{transform-origin:93.5px 11px}#koca .bay{transform-origin:101px 4px}
+#koca a[aria-current] .odam{animation:chiqish 3s .5s ease-in-out backwards!important}#koca a[aria-current] .bay{animation:bayroq .5s 3.4s 4}
+#koca a[aria-current] .strela{animation:buril 4s .5s ease-in-out 2}#koca a[aria-current] .ilmoq{animation:tushir 4s .5s ease-in-out 2!important}
+#koca a[aria-current] .varaq{animation:varaqla .9s calc(.5s + var(--i)*.55s) ease-in-out 1}#koca a[aria-current] .xabar{animation:xabar 1.2s .5s ease-out 3!important}
+@keyframes chiqish{0%,8%{transform:translate(-72px,33px)}20%{transform:translate(-60px,14px)}30%,36%{transform:translate(-48px,22px)}48%{transform:translate(-36px,3px)}58%,64%{transform:translate(-24px,11px)}76%{transform:translate(-12px,-7px)}86%{transform:none}93%{transform:translateY(-5px)}100%{transform:none}}
+@keyframes bayroq{50%{transform:scaleX(.6) skewY(8deg)}}@keyframes buril{0%,100%{transform:none}35%,60%{transform:scaleX(.3)}}@keyframes tushir{0%,100%{transform:none}18%{transform:translateY(7px)}35%,60%{transform:none}48%{transform:translateY(12px)}85%{transform:translateY(7px)}}
+@keyframes varaqla{0%{opacity:1;transform:none}50%{transform:scaleX(.04) skewY(-14deg)}92%{opacity:1;transform:scaleX(-1)}100%{opacity:0;transform:scaleX(-1)}}
+/* birinçi ekran: ikki soha ikki alohida kartada */
+#top .soha{margin-top:18px;padding:18px 20px 20px;border:1px solid #c6a15b66;border-left:5px solid #c6a15b;border-radius:10px;background:#0f3427;box-shadow:0 8px 18px #0000004d}#top .soha.info{background:#1a3447;border-color:#7fb0cf66;border-left-color:#7fb0cf}
+#top .soha h3{display:flex;align-items:center;gap:14px;border:0;padding:0;margin:0 0 6px;font-size:28px}.soha h3 svg{flex:none;width:46px;height:46px;padding:5px;border-radius:8px;background:#071c15;fill:none;stroke:#e3c990;stroke-width:2.500;stroke-linecap:round;stroke-linejoin:round}.soha.info h3 svg{background:#0b1d2c;stroke:#a9d3ec}
+#top .soha p{color:#c3d0c8;margin-bottom:12px}.tur{display:flex;flex-wrap:wrap;gap:8px}.tur span{padding:6px 14px;border:1px solid #7fb0cf99;border-radius:99px;font-size:19px;line-height:1.25}
+/* davlat binosi: bayroq kötariladi, projektorlar, eşik oçilib xodim kiradi, maşina ötadi */
+#davlat .nur1{transform-origin:128px 76px;animation:projektor 7s ease-in-out infinite alternate}#davlat .nur2{transform-origin:272px 76px;animation:projektor 9s ease-in-out infinite alternate-reverse}
+.bq.yon #davlat .kotar{animation:kotar 3.5s .4s ease-out backwards}.bq.yon #davlat .dr{animation:chiroq 10s calc(var(--i)*.35s) infinite}
+#davlat .xodim{animation:kirish 12s linear infinite}#davlat .qadam{animation:qadam .5s ease-in-out infinite alternate}#davlat .es1,#davlat .es2{animation:eshik 12s ease-in-out infinite}#davlat .es1{transform-origin:191px 0}#davlat .es2{transform-origin:209px 0}
+#davlat .mash{animation:mashina 12s 5s linear infinite backwards}
+@keyframes projektor{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}@keyframes kotar{from{transform:translateY(96px)}}@keyframes chiroq{0%{opacity:.12}4%,70%{opacity:1}74%,100%{opacity:.12}}
+@keyframes kirish{0%{transform:translate(150px,9px);opacity:0}4%{opacity:1}42%{transform:translate(16px,9px)}52%{transform:none;opacity:1}58%{transform:translateY(-3px) scale(.96);opacity:0}100%{transform:translateY(-3px);opacity:0}}@keyframes qadam{to{transform:translateY(-1.6px)}}
+@keyframes eshik{0%,40%,66%,100%{transform:none}47%,58%{transform:scaleX(.12)}}@keyframes mashina{0%{transform:translateX(-70px)}55%,100%{transform:translateX(500px)}}
+#davlat .bl{animation-duration:1.8s}@keyframes hilpir{0%,100%{transform:translateY(-3.5px)}50%{transform:translateY(3.5px)}}
+/* boğlaniş: kamera suratga oladi, qoğoz samolyot uçadi, telefon jiringlaydi */
+#aloqa .k svg{width:68px;height:68px;filter:none;border-radius:18px}#aloqa .k svg *{transform-box:fill-box;transform-origin:50% 50%}
+#aloqa .k:nth-child(1) svg{animation:suratga 3.2s infinite}#aloqa .k:nth-child(1) circle:nth-of-type(1){animation:linza 3.2s infinite}#aloqa .k:nth-child(1) circle:nth-of-type(2){animation:chaqmoq 3.2s infinite}
+#aloqa .k:nth-child(2) path{animation:samolyot 3.6s .4s ease-in infinite}
+#aloqa .k:nth-child(3) svg{animation:halqa 2.2s ease-out infinite}#aloqa .k:nth-child(3) path{animation:gudok 2.2s infinite}
+@media(max-width:720px){#aloqa .k{padding:16px;gap:12px 14px}#aloqa .k svg{width:56px;height:56px;border-radius:15px}#aloqa .k a{flex:1 1 180px;font-size:clamp(20px,6vw,26px)}#aloqa .k button{width:100%}}
+@keyframes suratga{0%,38%,56%,100%{transform:none}46%{transform:scale(.9)}}@keyframes linza{0%,20%,60%,100%{transform:none}34%{transform:scale(1.3)}46%{transform:scale(.45)}}@keyframes chaqmoq{0%,42%,64%,100%{transform:none}48%{transform:scale(3.4)}}
+@keyframes samolyot{0%,30%{transform:none}38%{transform:translate(-3px,3px)}58%{transform:translate(48px,-44px)}58.01%{transform:translate(-48px,44px);animation-timing-function:ease-out}84%,100%{transform:none}}
+@keyframes gudok{0%,50%,100%{transform:none}6%,18%,30%,42%{transform:rotate(-16deg)}12%,24%,36%{transform:rotate(16deg)}}@keyframes halqa{0%{box-shadow:0 0 0 0 #5fd0a0b3}60%,100%{box-shadow:0 0 0 16px #5fd0a000}}
+/* menyu rasmlarining öz harakati: faqat yonganda */
+#koca a:is(.navbat,:hover,[aria-current]) .odam{animation:zinadan 1.6s steps(1)}#koca a:is(.navbat,:hover,[aria-current]) .ilmoq{animation:ilmoq 1.6s ease-in-out}#koca a:is(.navbat,:hover,[aria-current]) .xabar{animation:xabar 1.2s ease-out}
+@keyframes zinadan{0%{transform:translate(-72px,33px)}25%{transform:translate(-48px,22px)}50%{transform:translate(-24px,11px)}75%,100%{transform:none}}@keyframes ilmoq{50%{transform:translateY(7px)}}@keyframes xabar{0%{transform:translateY(6px);opacity:.2}40%{transform:translateY(-3px);opacity:1}70%{transform:none}}
+/* bölimlar: tepadan pastga röyxat, har biri öz oynasida oçiladi */
+#jild,#lst{grid-template-columns:minmax(0,1fr)}#lst{display:grid;gap:12px}
+#lst a{display:flex;align-items:center;gap:18px;padding:12px 16px 12px 12px;background:#123a2c;border:1px solid #ffffff1f;border-radius:8px;color:#b9cabf;text-decoration:none;font-size:18px;line-height:1.25}
+#lst a:hover{background:#1b4a39;border-color:#c6a15b}#lst img{flex:none;width:132px;height:84px;object-fit:cover;border-radius:6px;background:#04120d}#lst span{flex:1}#lst b{display:block;font-size:25px;line-height:1.15;color:#f2f0e6;margin-bottom:4px}#lst a::after{content:"→";flex:none;font-size:24px;color:#e3c990}
+@media(max-width:560px){#lst a{gap:12px}#lst img{width:92px;height:68px}#lst b{font-size:22px}}
+#jild{padding:0;border:0;background:none}
+/* oyna menyu tagida turadi: yongan bino körinib turaveradi */
+html{scrollbar-gutter:stable}html,#ichi{scrollbar-color:#c6a15b #04120d}html:has(#oyna[open]){overflow:hidden}
+#oyna{position:fixed;z-index:4;inset:var(--nt,132px) 0 0;width:min(1240px,100%);height:auto;max-width:none;max-height:none;margin:0 auto;padding:0;border:solid #c6a15b;border-width:0 1px;background:var(--bg);color:var(--ink);overflow:hidden}
+#oyna[open]{display:flex;flex-direction:column}
+/* çiroq: tilla simdan yugurib keladi, keyin qavatlar birma-bir yonadi */
+nav::after{content:"";position:absolute;top:57px;left:var(--ox,0px);width:220px;height:20px;transform:translateX(-50%);background:radial-gradient(closest-side,#fff6d6,#f3cf7a99 35%,#f3cf7a00);opacity:0;transition:left .45s cubic-bezier(.5,0,.3,1),opacity .3s;pointer-events:none}
+nav.yoniq::after{opacity:1}
+#koca svg{transition:opacity .5s,filter .5s}#koca:has([aria-current]) a:not([aria-current]):not(:hover) svg{opacity:.45;filter:brightness(.7)}
+#koca a:hover:not([aria-current]) :is(.w,.y){fill:#c9a55a}
+#koca a[aria-current] svg{filter:drop-shadow(0 0 7px #f3cf7a99)}
+#koca a[aria-current] :is(.w,.y){fill:#ffe39c;animation:chaqna .5s calc(var(--d,0ms)*2 + 320ms) backwards}
+#koca a[aria-current] .t{animation:signal 1.1s 1s 3}
+#koca a.salom :is(.w,.y){animation:salom .9s calc(var(--d,0ms)*1.5) backwards}
+@keyframes chaqna{0%{fill:#0a2219}30%{fill:#fff}45%{fill:#5c4a26}65%{fill:#fff3c9}100%{fill:#ffe39c}}
+@keyframes signal{50%{opacity:.15}}@keyframes salom{50%{fill:#ffdc8c}}
+#oyna .tepa{flex:none;display:flex;align-items:center;gap:18px;padding:10px 14px;background:#04120d;border-bottom:1px solid #c6a15b}#oyna .tepa button{flex:none;min-height:52px;font-size:21px;padding:10px 24px}#oyna .tepa b{font-size:22px;line-height:1.15}
+#ichi{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}#ichi>section{border:0;min-height:100%;padding:clamp(28px,4vw,52px) clamp(16px,4vw,48px)}#ichi>section:not(.och),#ichi #car article:not(.och),#ish.bir .hd,#ish.bir #lst{display:none}
+#ichi #car{display:block;overflow:visible;padding:0}#ichi #car article{max-width:860px;margin:auto}
+@media(max-width:720px){#oyna{border:0}#oyna .tepa{gap:14px;padding:8px 10px}#oyna .tepa button{padding:10px 18px}#oyna .tepa b{font-size:20px}}
+</style>
+<dialog id="oyna" aria-labelledby="onom"><div class="tepa"><button id="orqa">← Orqaga</button><b id="onom"></b></div><div id="ichi"></div></dialog>
+<footer><div class="in"><small>© 2026 Abdulloh Xafizov, Toşkent</small></div></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// Menyudagi tört rasm: zinadan çiqiş, kran, kitob tomli akademiya, telefon-bino
+{const G=(x,y,n,m,dx,dy,w=4,h=5)=>Array.from({length:n*m},(_,i)=>{const r=i/n|0;return `<rect class="${(i*7+r)%5===2?'y':'w'}" x="${x+i%n*dx}" y="${y+r*dy}" width="${w}" height="${h}" rx=".6" style="--d:${(m-r)*70}ms"/>`}).join(''),
+U=(x,y,w)=>`<path fill="url(#fas)" d="M${x} ${y}h${w}V64h-${w}z"/><path fill="#0c2a20" d="M${x+w-3} ${y}h3V64h-3z"/>`,
+rasm=[
+U(8,48,24)+U(32,37,24)+U(56,26,24)+U(80,15,26)+G(13,53,2,1,8,9)+G(37,42,2,2,8,10)+G(61,31,2,3,8,10)+G(86,21,2,4,8,10)+`<path fill="none" stroke="#e3bd68" stroke-width="2.2" stroke-linejoin="round" d="M8 48h24V37h24V26h24V15h26"/><path stroke="#f2f0e6" stroke-width="1.4" d="M101 15V1"/><path class="bay" fill="#e3bd68" d="M101 1l-11 3.500 11 3.500z"/><g class="odam"><circle cx="85" cy="5" r="2.700" fill="#ffe7c2"/><path fill="#f2f0e6" d="M81.500 15V11a3.500 3.500 0 0 1 7 0v4z"/></g>`,
+U(6,28,26)+G(11,33,2,3,9,10,5,6)+`<path stroke="#d9b870" stroke-width="1.6" d="M4 28h30"/>`+U(42,42,34)+G(47,46,3,2,9,9,5,5)+`<path fill="none" stroke="#d9b870" stroke-width="1.6" d="M42 42h34M43 42V29M54 42V29M64 42V29M75 42V29M41 29h36"/><path fill="none" stroke="#f0b23c" stroke-width="1.8" d="M90 64V10M97 64V10M90 64l7-9-7-9 7-9-7-9 7-9-7-9M93.500 2v9"/><g class="strela"><path fill="none" stroke="#f0b23c" stroke-width="1.8" d="M40 11h70M93.500 2L42 11M93.500 2L110 11"/><path fill="#8d7140" d="M103 11h7v8h-7z"/><g class="ilmoq"><path stroke="#fff3d0" stroke-width="1.2" d="M59 11v7"/><path fill="#ffe39c" d="M52 18h14v4H52z"/></g></g>`,
+`<path fill="url(#fas)" d="M20 38h74v24H20z"/><rect class="w" x="30" y="44" width="8" height="16" style="--d:210ms"/><rect class="y" x="44" y="44" width="8" height="16" style="--d:140ms"/><rect class="w" x="62" y="44" width="8" height="16" style="--d:140ms"/><rect class="w" x="76" y="44" width="8" height="16" style="--d:210ms"/><path fill="#7fb89e" d="M23 42h4v18h-4zM39 42h4v18h-4zM54.500 42h5v18h-5zM71 42h4v18h-4zM87 42h4v18h-4z"/><path fill="#d9b870" d="M17 60h80v4H17zM18 38h78v3H18z"/><path fill="#e9dfc6" stroke="#c6a15b" stroke-width="1.6" stroke-linejoin="round" d="M57 24C48 16 30 15 12 20v15c18-4 36-3 45 4 9-7 27-8 45-4V20c-18-5-36-4-45 4z"/><path fill="none" stroke="#8d7140" stroke-width="1.3" d="M57 24v15M19 24c12-2 23-1 31 3M19 29c12-2 23-1 31 3M95 24c-12-2-23-1-31 3M95 29c-12-2-23-1-31 3"/>${[0,1,2].map(i=>`<path class="varaq" style="--i:${i}" fill="#fffaf0" stroke="#c6a15b" stroke-width="1.2" stroke-linejoin="round" d="M57 24C66 16 84 15 102 20v15c-18-4-36-3-45 4z"/>`).join('')}<circle class="w lam" cx="57" cy="9" r="5" style="--d:330ms"/><path fill="#d9b870" d="M54.500 14h5v3h-5z"/><path class="t" stroke="#ffe39c" stroke-width="1.6" stroke-linecap="round" d="M57 0v1.500M47 9h-3M70 9h-3M49.500 2.500l-2-2M64.500 2.500l2-2"/>`,
+U(8,44,24)+G(13,49,2,1,9,9,5,6)+U(82,38,24)+G(87,43,2,2,9,10,5,6)+`<rect x="40" y="3" width="34" height="60" rx="6" fill="#123a2c" stroke="#e3bd68" stroke-width="2.2"/><path stroke="#e3bd68" stroke-width="1.8" stroke-linecap="round" d="M53 8h8"/>`+G(45,13,3,4,8.5,10,7,7)+`<path fill="#071c15" d="M52 55h10v9H52z"/><g class="xabar"><path fill="#f2f0e6" d="M9 14a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v9a4 4 0 0 1-4 4h-5l-6 6v-6h-5a4 4 0 0 1-4-4z"/><path fill="#0e6b4a" d="M14 17h3v3h-3zM19.500 17h3v3h-3zM25 17h3v3h-3z"/></g><path class="t" fill="none" stroke="#ffe39c" stroke-width="2" stroke-linecap="round" d="M81 21a9 9 0 0 0 0-12M87 26a16 16 0 0 0 0-22M93 31a23 23 0 0 0 0-31"/>`];
+document.querySelectorAll('#koca svg').forEach((s,i)=>s.innerHTML=rasm[i])}
+// Oynalar: manzildagi #nom qaysi bölim yoki loyiha oçiqligini bildiradi
+const oyna=$('oyna'),ichi=$('ichi'),menyu=document.querySelector('nav'),asosiy=document.querySelector('main'),nomlar={},ota={};
+const binolar=[...document.querySelectorAll('#koca a')],tinch=matchMedia('(prefers-reduced-motion:reduce)').matches;
+binolar.forEach(a=>{const i=a.hash.slice(1);nomlar[i]=a.querySelector('span').textContent;ichi.append($(i))});
+document.querySelectorAll('#jild a').forEach(a=>{const i=a.hash.slice(1);nomlar[i]=a.querySelector('b').textContent;ota[i]='orgataman';ichi.append($(i))});
+document.querySelectorAll('#lst a').forEach(a=>{const i=a.hash.slice(1);nomlar[i]=a.querySelector('b').textContent;ota[i]='ish'});
+const kim=h=>nomlar[h.slice(1)]?h.slice(1):'',yol=[location.hash],joriy=()=>$(kim(location.hash));
+let bino=null,harakat=null;
+// Oyna yongan binodan ösib çiqadi, yopilganda öşa binoga qaytadi
+const uchir=(yop,kut)=>{harakat?.cancel();const r=bino.getBoundingClientRect();
+ // Telefonda yengil harakat: oyna darhol körinadi
+ if(innerWidth<=720){oyna.style.transformOrigin='';return harakat=oyna.animate(yop?[{opacity:1},{opacity:0}]:[{transform:'translateY(22px)'},{transform:'none'}],{duration:tinch?0:yop?140:240,easing:'ease-out',fill:'both'})}
+ oyna.style.transformOrigin=`${r.left+r.width/2-oyna.offsetLeft}px 0`;
+ const bosh={transform:'scale(.09,.02)',opacity:0},oxir={transform:'none',opacity:1};
+ return harakat=oyna.animate(yop?[oxir,bosh]:[bosh,oxir],{duration:tinch?0:yop?340:520,delay:tinch?0:kut,easing:yop?'cubic-bezier(.6,0,.9,.4)':'cubic-bezier(.2,.8,.2,1)',fill:'both'})};
+const och=()=>{menyu.classList.remove('yoniq');binolar.forEach(a=>a.removeAttribute('aria-current'))};
+const korsat=boshida=>{const e=joriy();ichi.querySelectorAll('video').forEach(v=>v.pause());
+ if(!e){if(oyna.open&&bino){const b=bino;asosiy.inert=false;uchir(true,0).onfinish=()=>{oyna.close();harakat.cancel();och();bino=null;b.focus({preventScroll:true})}}return}
+ const ildiz=binolar.find(a=>a.hash.slice(1)===(ota[e.id]||e.id)),yangi=ildiz!==bino||!oyna.open;
+ const loyiha=e.matches('article'),bolim=loyiha?$('ish'):e;
+ [...ichi.children].forEach(s=>s.classList.toggle('och',s===bolim));
+ document.querySelectorAll('#car article').forEach(a=>a.classList.toggle('och',a===e));
+ $('ish').classList.toggle('bir',loyiha);$('onom').textContent=nomlar[e.id];
+ bino=ildiz;document.documentElement.style.setProperty('--nt',menyu.offsetHeight+'px');
+ const r=bino.getBoundingClientRect();menyu.style.setProperty('--ox',r.left+r.width/2+'px');
+ if(yangi)och();menyu.classList.add('yoniq');bino.setAttribute('aria-current','true');
+ if(!oyna.open)oyna.show();asosiy.inert=true;
+ if(yangi||harakat?.playState==='running')uchir(false,boshida?0:yangi?160:0);
+ ichi.scrollTop=0;$('orqa').focus({preventScroll:true})};
+const orqaga=()=>{const h=location.hash,u=ota[kim(h)]||'';
+ if(yol.length<2||kim(yol[yol.length-2])!==u){location.hash=u||'top';return}
+ history.back();setTimeout(()=>{if(location.hash===h)location.hash=u||'top'},400)};
+binolar.forEach(a=>a.onclick=e=>{if(a===bino&&a.hash===location.hash){e.preventDefault();orqaga()}});
+addEventListener('hashchange',()=>{const h=location.hash;if(yol.length>1&&yol[yol.length-2]===h)yol.pop();else yol.push(h);korsat()});
+$('orqa').onclick=orqaga;
+// Logotip: oyna uyga yiğilib kiradi, çiroq ham uyga yuguradi
+$('uy').onclick=()=>{if(bino){bino=$('uy');const r=bino.firstElementChild.getBoundingClientRect();menyu.style.setProperty('--ox',r.left+r.width/2+'px')}scrollTo(0,0)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&joriy()){e.preventDefault();orqaga()}});
+addEventListener('resize',()=>{document.documentElement.style.setProperty('--nt',menyu.offsetHeight+'px');if(bino){const r=bino.getBoundingClientRect();menyu.style.setProperty('--ox',r.left+r.width/2+'px')}});
+korsat(true);
+// Sahifa oçilganda binolar bir marta navbat bilan yonib ötadi
+if(!joriy())binolar.forEach((a,i)=>setTimeout(()=>{a.classList.add('salom');setTimeout(()=>a.classList.remove('salom'),1500)},700+i*350));
+// Keyin çiroq uydan boshlab binolarga navbat bilan yurib turadi; oyna oçiqligida faqat uy lipillaydi
+if(!tinch){const uy=$('uy'),qator=[uy,...binolar];let n=0;setInterval(()=>{if(document.hidden)return;qator.forEach(a=>a.classList.remove('navbat'));const a=qator[n++%qator.length];if(oyna.open&&a!==uy)return;
+ if(a===uy){uy.classList.add('sonik');setTimeout(()=>uy.classList.remove('sonik'),450)}setTimeout(()=>a.classList.add('navbat'),a===uy?450:0)},1700)}
+
+const pick=(box,list,show)=>{box.innerHTML=list.map((x,i)=>`<button data-k="${i}">${x[0]}</button>`).join('');
+ const set=k=>{[...box.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===k));show(list[k])};
+ box.onclick=e=>{const b=e.target.closest('button');if(b)set(+b.dataset.k)};set(0)};
+pick($('tabs'),[
+['Salomlaşiş',['m','Assalomu alaykum, … aka, yaxşimisiz? Mening ismim …, … kompaniyasidan qönğiroq qilyapman.'],['m','Siz bizning turar joy loyihamizga qiziqib, raqamingizni qoldirgan ekansiz.'],['c','Ha, qoldirgandim.']],
+['Dasturlaş',['m','… aka, keling, vaqtingizni tejaş uçun sizga mos xonadonni tanlaşga yordam beradigan bir neçta qisqa savol beraman.'],['c','Mayli, söravering.']],
+['Ehtiyojni aniqlaş',['m','Xonadon olişni qaçonga möljallayapsiz?'],['c','Bahorga.'],['m','Neça xonali xonadon olmoqçisiz?'],['c','Ikki xonali.'],['m','Oxirgi savol: boşlanğiç tölovga qança möljallagansiz?']],
+['Prezentatsiya',['m','… aka, sizni tuşundim. Loyihamiz haqida qisqaça ma’lumot beraman.'],['m','Sizga mos ikki xonali xonadonlarimiz bor. Narx 1 m² uçun … dan boşlanadi, aniq narx qavat va maydonga boğliq. Qolganini ofisimizda körsatib bersam, yaxşi bölardi.']],
+['SEMN: ofisga taklif',['m','… aka, sizga noyob taklifim bor: sizni sotuv ofisimizga mehmon sifatida taklif qilmoqçiman. Telefonda loyihani töliq tuşuntirib bölmaydi.'],['m','Qaynoq kofe ustida katta maketni körsataman, xonadon tanlaymiz. Keyin uning 3D körinişi, planirovkasi va peregorodkalarini körasiz.'],['m','Eng muhimi, loyiha sizga töğri keladimi yoki yöqmi, şuni bilib olasiz.']],
+['E’tirozlar bilan işlaş',['c','Avval narxini ayting.'],['m','Narx maydon va qavatga qarab farq qiladi, şuning uçun sizni ofisga taklif qilyapman.'],['c','Baribir, taxminan qança?'],['m','Tuşunaman, … aka. Aynan şuning uçun sizni ofisga taklif qilyapman: özingizga mos variantni aniq hisoblab beraman.']],
+['Uçraşuv belgilaş',['m','… aka, ertaga kunning ikkinçi qismida, soat 5–6 larga vaqtingiz bormi?'],['c','Ertaga bandman.'],['m','Unda indinga ertalab 10–11 larga yoki kunning ikkinçi qismida 5–6 larga, qaysi biri qulay?'],['c','Ertalab 10 da.'],['m','Zör! Sizni indinga soat 10 da kutamiz. Kelişingizdan oldin yana qönğiroq qilib eslataman.']]
+],x=>{$('ph').innerHTML=`<b>${x[0]}</b>`+x.slice(1).map(l=>`<p class="${l[0]}">${l[1]}</p>`).join('')+'<small>Namuna suhbat</small>'});
+pick($('ob'),[
+['Qimmat ekan','Qöşiliş va asoslaş',['Qöşiliş','Tuşunaman, … aka, uy katta xarajat. Narx masalasi rostdan ham muhim.'],['Asoslaş','Narx xonadon maydoni, qavati va topşiriş muddatiga qarab farq qiladi. Boşlanğiç tölovingizga mos variant va tölovni bölib tölaş imkonini ham birga hisoblab köramiz.'],['Qayta savol','Nimaga soliştirib qimmat deyapsiz: umumiy narxigami yoki boşlanğiç tölovigami?']],
+['Öylab köraman','Qöşiliş va savol',['Qöşiliş','Albatta, … aka, uy jiddiy qaror, öylab köriş kerak.'],['Savol','Aynan qaysi jihatini öylab körmoqçisiz: narxi, joylaşuvi yoki topşiriş muddatimi?'],['Taklif','Aynan şuning uçun sizni ofisga taklif qilyapman: maketni öz közingiz bilan körsangiz, qaror qiliş osonroq böladi.']],
+['Narxi qança?','Qöşiliş va savol',['Qöşiliş','Narx haqida albatta aytaman, bu juda muhim savol.'],['Savol','Sizga töğri variantni tanlab berişim uçun bir-ikki savol bersam böladimi? Neça xonali uy qidiryapsiz?'],['Yana sörasa','Narx maydon va qavatga qarab farq qiladi, şuning uçun sizni ofisga taklif qilyapman. U yerda aniq hisoblab beraman.']],
+['Oilam bilan maslahatlaşaman','Qöşiliş va savol',['Qöşiliş','Juda töğri, bunday qarorni oila bilan birga qilgan yaxşi.'],['Savol','Körişga turmuş örtoğingiz yoki boşqa yaqinlaringiz ham kela oladimi?'],['Taklif','Unda oilangiz bilan birga keling: hammaning savoliga joyida javob beraman.']],
+['Vaqtim yöq','Qöşiliş va savol',['Qöşiliş','Tuşunaman, vaqtingizni qadrlayman.'],['Savol','Indinga ertalab 10–11 larga yoki kunning ikkinçi qismida 5–6 larga, qaysi biri qulay?']]
+],x=>{$('an').innerHTML=`<p class="fo">Formula: ${x[1]}</p>`+x.slice(2).map(l=>`<div><b>${l[0]}</b><span>${l[1]}</span></div>`).join('')});
+// Davlat binosi: osmon, derazalar, ustunlar va hilpiragan bayroq
+{const N=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),R=(x,y,w,h,f,k='',i=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" class="${k}" style="--i:${i}"/>`;
+const yul=[[28,22],[70,46],[112,16],[150,38],[330,20],[352,52],[462,24],[306,42]];
+$('davlat').innerHTML=`<defs><linearGradient id="osm" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0b1d2c"/><stop offset=".55" stop-color="#28506a"/><stop offset=".86" stop-color="#c98f55"/></linearGradient>
+<linearGradient id="byr" x1="0" y1="0" x2="0" y2="1"><stop offset=".31" stop-color="#0099b5"/><stop offset=".31" stop-color="#ce1126"/><stop offset=".345" stop-color="#ce1126"/><stop offset=".345" stop-color="#fff"/><stop offset=".655" stop-color="#fff"/><stop offset=".655" stop-color="#ce1126"/><stop offset=".69" stop-color="#ce1126"/><stop offset=".69" stop-color="#1eb53a"/></linearGradient></defs>
+<path fill="url(#osm)" d="M0 0h480v178H0z"/>`+yul.map(([x,y],i)=>`<circle class="yul" style="--i:${i}" cx="${x}" cy="${y}" r="1.4" fill="#fff3d0"/>`).join('')+
+`<path class="nur1" fill="#cfeaff" opacity=".16" d="M126 76L104-60h48L130 76z"/><path class="nur2" fill="#cfeaff" opacity=".16" d="M270 76L248-60h48L274 76z"/><path fill="#1b3a4c" d="M0 150v-34h26v-14h22v20h20v-30h18v58zM386 150v-40h20v14h24v-24h20v18h30v32z"/>
+<path fill="#0f2a39" stroke="#d9b870" d="M52 78h92v74H52zM256 78h92v74h-92z"/><path fill="#163a4c" stroke="#d9b870" d="M138 70h124v82H138z"/>
+<path fill="#1d4a5f" stroke="#d9b870" stroke-width="1.5" d="M128 70l72-36 72 36z"/><circle cx="200" cy="56" r="6" fill="#ffd98a" stroke="#d9b870"/><path fill="#d9b870" d="M48 75h84v4H48zM268 75h84v4h-84zM126 69h148v5H126z"/>`+
+N(8,i=>R(62+i%4*20,90+(i>>2)*28,11,18,'','dr',i))+N(8,i=>R(266+i%4*20,90+(i>>2)*28,11,18,'','dr',i+3))+N(4,i=>R(153+i*26+(i>1?4:0),86,12,24,'','dr',i+6))+R(191,116,18,36,'#ffe7ad')+R(191,116,9,36,'#7a5427','es1')+R(200,116,9,36,'#7a5427','es2')+
+N(6,i=>`<path fill="#e9dfc6" d="M${141+i*21.6+(i>2?2:0)} 76h9v72h-9z"/>`)+
+`<path fill="#d9b870" d="M130 148h140v4H130z"/><path fill="#2b5061" d="M120 152h160v5H120zM110 157h180v5H110z"/><path fill="#0a1c27" d="M0 162h480v16H0z"/><path fill="#ffd98a" opacity=".22" d="M190 162h20l26 16h-72z"/>
+<path stroke="#e9dfc6" stroke-width="3" d="M376 12v152"/><circle cx="376" cy="10" r="3.500" fill="#d9b870"/><path fill="#d9b870" d="M366 160h20v4h-20z"/>`+
+'<g class="xodim"><g class="qadam"><circle cx="200" cy="129" r="4" fill="#f1d3ae"/><path fill="#0b1622" stroke="#8fb0c4" stroke-width=".6" d="M195 152v-14a5 4.500 0 0 1 10 0v14h-4v-6h-2v6z"/><path fill="#d9b870" d="M206 143h7v5h-7z"/></g></g><g class="kotar">'+
+N(14,i=>R(377.5+i*6,17,6.4,44,'url(#byr)','bl',i))+
+`<g class="bl" style="--i:3"><path fill="#fff" d="M391 19a5 5 0 1 0 0 10 4.200 5 0 1 1 0-10z"/>`+[[2,3],[1,4],[0,5]].map(([b,n],q)=>N(n,i=>`<circle cx="${397+(b+i)*3.4}" cy="${20.5+q*3.5}" r="1" fill="#fff"/>`)).join('')+'</g></g><g class="mash"><path fill="#ffe7ad" opacity=".3" d="M52 168l34-4v12z"/><path fill="#0b1016" stroke="#8fb0c4" stroke-width=".8" d="M4 172v-6l9-1 7-6h16l7 6 9 2v5z"/><path fill="#8fc4de" d="M16 165l5-4h6v4zM29 161h6l5 4H29z"/><circle cx="15" cy="172" r="3.500" fill="#d9dfe3"/><circle cx="42" cy="172" r="3.500" fill="#d9dfe3"/></g>'}
+// Mehmonxona qabulxonasi: qönğiroqça bosiladi, tovuş tarqaladi, kalitlar tebranadi
+{const N=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+$('mehmon').innerHTML=`<defs><radialGradient id="nur" cx="410" cy="62" r="190" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+<linearGradient id="tilla" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#7d5a1f"/><stop offset=".3" stop-color="#fff0bd"/><stop offset=".55" stop-color="#dcae49"/><stop offset="1" stop-color="#8a6424"/></linearGradient></defs>
+<path fill="#2c1f12" d="M0 0h480v178H0z"/><path stroke="#3d2c1a" stroke-width="2" d="M210 0v140M250 0v140M290 0v140M330 0v140M370 0v140M410 0v140M450 0v140"/>
+<path fill="#4a321a" stroke="#d9b870" stroke-width="1.5" d="M22 14h168v112H22z"/>`+
+N(8,i=>{const x=31+i%4*39,y=22+(i>>2)*51;return `<path fill="#1d140b" d="M${x} ${y}h33v43H${x}z"/><g class="kal" style="--i:${i}"><path stroke="#f0cd7c" stroke-width="2" fill="none" d="M${x+16.5} ${y+4}v4"/><circle cx="${x+16.5}" cy="${y+12}" r="4.500" fill="none" stroke="#f0cd7c" stroke-width="2.500"/><path stroke="#f0cd7c" stroke-width="2.500" fill="none" d="M${x+16.5} ${y+17}v18M${x+16.5} ${y+28}h6M${x+16.5} ${y+34}h6"/></g>`})+
+`<path class="lampa" fill="url(#nur)" d="M200 0h280v178H200z"/><path fill="#ffe7ad" stroke="#d9b870" d="M390 34h40l16 44h-72z"/><path fill="url(#tilla)" d="M407 78h6v52h-6zM392 130h36v8h-36z"/>
+<path fill="#6b4724" d="M0 138h480v40H0z"/><path fill="#d9b870" d="M0 138h480v3H0z"/><path stroke="#4d3218" stroke-width="2" fill="none" d="M18 150h134v19H18zM173 150h134v19H173zM328 150h134v19H328z"/>
+<g class="qong"><g class="tug"><path fill="url(#tilla)" d="M271 58h10v14h-10z"/><ellipse cx="276" cy="57" rx="12" ry="5" fill="url(#tilla)"/></g><path fill="url(#tilla)" d="M222 126c0-34 24-56 54-56s54 22 54 56z"/><path fill="none" stroke="#fffbe6" stroke-width="4" stroke-linecap="round" d="M238 112c3-15 10-24 20-29"/><path fill="#5c4116" d="M222 126h108v3H222z"/><path fill="url(#tilla)" d="M212 129h128l6 9H206z"/></g>`+
+N(3,i=>`<path class="tol" style="--i:${i}" fill="none" stroke="#ffe7ad" stroke-width="3" stroke-linecap="round" d="M${216-i*0-i*4} ${76-i*11}q${14+i*2}-${20+i*3} ${32+i*2}-${28+i*2}M${336+i*4} ${76-i*11}q-${14+i*2}-${20+i*3}-${32+i*2}-${28+i*2}"/>`)+
+`<g class="mijoz"><path fill="#8a4a2c" stroke="#d9b870" d="M378 146h28v30h-28z"/><path fill="none" stroke="#d9b870" stroke-width="2" d="M386 146v-7h12v7"/><circle cx="360" cy="104" r="11" fill="#f1d3ae"/><path fill="#2a1a10" d="M348.500 103a11.500 11.500 0 0 1 23 0c-7-1-15-2-23 0z"/><path fill="#2f6f8f" d="M342 178v-42a18 17 0 0 1 36 0v42z"/><path fill="none" stroke="#2f6f8f" stroke-width="7" stroke-linecap="round" d="M347 136l-9 8"/></g>
+<g class="kalit" style="transform-origin:165px 98px"><circle cx="165" cy="90" r="5" fill="none" stroke="#ffe39c" stroke-width="3"/><path stroke="#ffe39c" stroke-width="3" fill="none" d="M165 95v18M165 106h6M165 112h6"/></g>`}
+// Adolat: tarozi tebranadi va teng töxtaydi, ikki pallada jamoa bir xil
+{const kishi=(x,y,r)=>`<circle cx="${x}" cy="${y-25}" r="6.5" fill="#f1d3ae"/><path fill="${r}" d="M${x-10} ${y}v-7a10 9 0 0 1 20 0v7z"/>`,
+palla=(x,k)=>`<g class="${k}"><path fill="none" stroke="#f0cd7c" stroke-width="1.5" d="M${x} 52l-40 76M${x} 52l40 76"/>${kishi(x-22,128,'#5fae8c')+kishi(x+22,128,'#4f8fb0')+kishi(x,128,'#dcae49')}<path fill="url(#oltin)" d="M${x-46} 127h92c-4 15-22 21-46 21s-42-6-46-21z"/></g>`;
+$('tarozi').innerHTML=`<defs><radialGradient id="shula" cx="160" cy="52" r="150" gradientUnits="userSpaceOnUse"><stop stop-color="#ffd98a" stop-opacity=".6"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient><linearGradient id="oltin" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8a6424"/><stop offset=".35" stop-color="#fff0bd"/><stop offset=".6" stop-color="#dcae49"/><stop offset="1" stop-color="#8a6424"/></linearGradient></defs>
+<path fill="#0c3527" d="M0 0h320v200H0z"/><path fill="#124635" d="M14 22h16v156H14zM44 22h16v156H44zM260 22h16v156h-16zM290 22h16v156h-16zM6 12h62v10H6zM252 12h62v10h-62z"/><path class="nr" fill="url(#shula)" d="M0 0h320v200H0z"/>
+<path fill="#071c15" d="M0 178h320v22H0z"/><path fill="url(#oltin)" d="M156 46h8v122h-8zM136 166h48v7h-48zM120 173h80v8h-80z"/>
+${palla(70,'pa')+palla(250,'pb')}<g class="shy"><path fill="url(#oltin)" d="M66 49h188v6H66z"/><circle cx="70" cy="52" r="5" fill="#f0cd7c"/><circle cx="250" cy="52" r="5" fill="#f0cd7c"/></g><circle cx="160" cy="52" r="10" fill="#f0cd7c" stroke="#8a6424" stroke-width="2"/><path fill="#f0cd7c" d="M160 18l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z"/>`}
+// Manzaralar faqat ekranda körinib turganda harakatlanadi
+const mk=new IntersectionObserver(v=>v.forEach(e=>e.target.classList.toggle('kor',e.isIntersecting)));document.querySelectorAll('.manzara,.zina').forEach(e=>mk.observe(e));
+
+// Bir Group: reklama ekranida sotuv ösadi, kran ostida bino qavatma-qavat kötariladi
+{const N=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),R=(x,y,w,h,f,k='',i=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" class="${k}" style="--i:${i}"/>`;
+$('qurilish').innerHTML=`<defs><linearGradient id="tong" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#071f2b"/><stop offset=".5" stop-color="#2b6a68"/><stop offset=".88" stop-color="#f0b765"/></linearGradient></defs><path fill="url(#tong)" d="M0 0h480v178H0z"/>
+<path fill="#174840" d="M0 160v-40h14v-16h20v30h130v-44h18v24h66v-34h20v44h84v-30h40v20h22v-36h24v26h42v56z"/>
+<path stroke="#d9b870" stroke-width="5" d="M52 104v56M122 104v56"/><path fill="#0a2a1e" stroke="#d9b870" stroke-width="3" d="M16 18h142v88H16z"/><path stroke="#ffffff2b" d="M26 44h122M26 62h122M26 80h122"/><text x="27" y="35" fill="#f0cd7c" font-size="15" font-weight="700">Sotuv</text>`+
+N(5,i=>R(32+i*23,98-16-i*10,14,16+i*10,i===4?'#f0cd7c':'#5fae8c','us',i))+
+`<path class="chz" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M34 74l24-10 22-6 22-14 34-18M126 25l10 1-3 10"/>
+<path fill="#10392d" stroke="#d9b870" d="M184 62h56v98h-56z"/><path fill="#d9b870" d="M181 58h62v5h-62z"/>`+
+N(18,i=>R(192+i%3*16,71+(i/3|0)*14,9,8,i%5===3?'#2f6a57':'#ffd98a'))+
+N(6,i=>`<g class="fl" style="--i:${i}"><path fill="${i>3?'#c9bfa6':'#e9dfc6'}" d="M270 ${144-i*17}h84v16h-84z"/><path fill="#8d7140" d="M266 ${142-i*17}h92v3h-92z"/>`+N(4,k=>R(277+k*19,149-i*17,12,8,i>3?'#4a5b55':'#ffd98a'))+'</g>')+
+`<path stroke="#f0b23c" stroke-width="3" fill="none" d="M396 160V14M408 160V14M396 160l12-14-12-14 12-14-12-14 12-14-12-14 12-14-12-14 12-14M258 26h200M258 18h140M402 4l-120 14M402 4l54 22M402 4v14"/><path stroke="#f0b23c" stroke-width="1.5" fill="none" d="M258 18l12 8 12-8 12 8 12-8 12 8 12-8 12 8 12-8 12 8 12-8 12 8 12-8"/><path fill="#5d4a2a" d="M436 26h22v18h-22z"/><path fill="#ffe7ad" stroke="#8a6424" d="M392 28h20v16h-20z"/><circle class="mil" cx="402" cy="4" r="3" fill="#ff5b45"/>
+<g class="arv"><path fill="#d9b870" d="M362 25h16v5h-16z"/><path stroke="#fff3d0" stroke-width="1.5" fill="none" d="M370 30v10M370 40l-14 7M370 40l14 7"/><path fill="#c9bfa6" stroke="#8d7140" d="M352 46h36v6h-36z"/></g>
+<path fill="#0a1f18" d="M0 160h480v18H0z"/><path stroke="#f0b23c" stroke-width="4" stroke-dasharray="12 10" d="M256 166h210"/>`}
+const yo=new IntersectionObserver(v=>v.forEach(e=>{if(e.isIntersecting){e.target.classList.add('yon');yo.unobserve(e.target)}}),{rootMargin:'0px 0px -35% 0px'});document.querySelectorAll('.bq').forEach(e=>yo.observe(e));
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{let t='Nusxalandi';try{await navigator.clipboard.writeText(b.dataset.c)}catch{t='Qölda nusxalang'}b.textContent=t;setTimeout(()=>b.textContent='Nusxalaş',2000)});
+}</script>
+</body></html>
